@@ -1,0 +1,23 @@
+survey_year,day,activity,n,below_0,above_24,above_Q3_plus_3IQR,max,rows_all_zero,rows_not_24
+2020,workplace day,commute,1507,0,0,23.0,20.0,,
+2020,workplace day,work,1507,0,3,26.0,60.0,,
+2020,workplace day,personal,1507,0,0,10.0,20.0,,
+2020,workplace day,caring,1507,1,0,22.0,20.0,,
+2020,workplace day,ROW TOTAL,1507,0,6,,120.0,4.0,1275.0
+2020,remote day,commute,1507,0,0,42.0,20.0,,
+2020,remote day,work,1507,0,2,10.0,40.0,,
+2020,remote day,personal,1507,0,0,7.0,20.0,,
+2020,remote day,caring,1507,0,0,1.0,20.0,,
+2020,remote day,ROW TOTAL,1507,0,4,,100.0,2.0,1261.0
+2021,workplace day,commute,1509,0,0,13.0,20.0,,
+2021,workplace day,work,1509,0,0,11.0,20.0,,
+2021,workplace day,personal,1507,0,0,7.0,14.0,,
+2021,workplace day,caring,1495,0,0,3.0,19.0,,
+2021,workplace day,sleep,1500,0,0,12.0,20.0,,
+2021,workplace day,ROW TOTAL,1512,0,1,,24.02,0.0,0.0
+2021,remote day,commute,1488,0,0,98.0,24.0,,
+2021,remote day,work,1509,0,0,7.0,24.0,,
+2021,remote day,personal,1505,0,0,8.0,24.0,,
+2021,remote day,caring,1494,0,0,2.0,17.0,,
+2021,remote day,sleep,1503,0,0,12.0,14.0,,
+2021,remote day,ROW TOTAL,1512,0,0,,24.0,0.0,0.0

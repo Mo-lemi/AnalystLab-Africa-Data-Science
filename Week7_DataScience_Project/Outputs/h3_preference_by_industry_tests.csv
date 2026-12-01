@@ -1,0 +1,3 @@
+survey_year,n,industry_groups,combined_industries,chi2,dof,chi2_p,cramers_v,min_expected,kw_H,kw_p,epsilon_squared
+2020,1371,13,"Wholesale Trade; Arts and Recreation; Accommodation and Food; Electricity, Gas, Water and Waste; Rental, Hiring and Real Estate; Agriculture, Forestry and Fishing; Mining",73.66944970714526,36,0.0002143846752601148,0.09577226962643207,2.986141502552881,42.08780853971892,3.2191021191213e-05,0.030721028131181695
+2021,1512,14,"Arts and Recreation; Electricity, Gas, Water and Waste; Accommodation and Food; Rental, Hiring and Real Estate; Mining; Agriculture, Forestry and Fishing",160.7486648102815,39,1.016896377495658e-16,0.16397630726656326,3.4193121693121693,63.732809633406355,1.1190287704936922e-08,0.04217922543574213

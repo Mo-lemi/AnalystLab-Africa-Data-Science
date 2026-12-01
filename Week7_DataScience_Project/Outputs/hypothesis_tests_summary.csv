@@ -1,0 +1,13 @@
+hypothesis,description,test,statistic,p_value,effect_size,effect_measure,n,p_holm,significant_raw,significant_holm,practical_size
+H1,"Post-COVID preferred remote share, 2021 vs 2020",Mann-Whitney U,1046751.0,0.6429060389263446,0.009913398863070633,rank-biserial r,2883,0.6429060389263446,False,False,negligible
+H2 (2020),"Remote frequency (recent) vs self-reported productivity, 2020",Spearman,0.12869793736270466,5.364919883845897e-07,0.12869793736270466,Spearman ρ,1507,4.291935907076718e-06,True,True,small
+H2 (2021),"Remote frequency (recent) vs self-reported productivity, 2021",Spearman,0.16698390492235252,6.419432120343807e-11,0.16698390492235252,Spearman ρ,1512,6.419432120343807e-10,True,True,small
+H3 (2020),"Industry vs post-COVID preference, 2020",Chi-square,73.66944970714526,0.0002143846752601148,0.09577226962643207,Cramér's V,1371,0.0012863080515606888,True,True,small
+H3 (2021),"Industry vs post-COVID preference, 2021",Chi-square,160.7486648102815,1.016896377495658e-16,0.16397630726656326,Cramér's V,1512,1.1185860152452237e-15,True,True,small
+H4,"Organisational encouragement vs recommending remote work (2020, last 3 months)",Spearman,0.41592791172309973,7.948809972528024e-63,0.41592791172309973,Spearman ρ,1476,9.538571967033629e-62,True,True,medium
+H5 (2020),"Regional vs Metro post-COVID preference, 2020",Mann-Whitney U,132069.5,0.050906426551040336,-0.07739837511963055,rank-biserial r,1371,0.20362570620416134,False,False,negligible
+H5 (2021),"Regional vs Metro post-COVID preference, 2021",Mann-Whitney U,211812.5,0.3096574968914414,0.035436429275017334,rank-biserial r,1512,0.6193149937828828,False,False,negligible
+"H6 (2020, productivity)","Managers vs non-managers, productivity, 2020",Mann-Whitney U,248948.5,0.051660362818706805,0.05968449773759499,rank-biserial r,1371,0.20362570620416134,False,False,negligible
+"H6 (2020, future preference)","Managers vs non-managers, future preference, 2020",Mann-Whitney U,202615.0,8.809350793562323e-06,-0.13754059771758886,rank-biserial r,1371,6.166545555493626e-05,True,True,small
+"H6 (2021, productivity)","Managers vs non-managers, productivity, 2021",Mann-Whitney U,313906.5,0.00034968362819979713,0.10519756009541337,rank-biserial r,1512,0.0017484181409989858,True,True,small
+"H6 (2021, future preference)","Managers vs non-managers, future preference, 2021",Mann-Whitney U,238681.0,6.899085265873031e-08,-0.1596553150663228,rank-biserial r,1512,6.209176739285728e-07,True,True,small

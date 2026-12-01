@@ -1,0 +1,13 @@
+variable,inconsistency,treatment,code
+Industry,2020 adds ' Services' to 8 of 19 labels ('Financial and Insurance Services'),Suffix removed (except 'Other Services'); all 19 labels then match,rws_prep.harmonise_industry
+Occupation,2020: major group ('Sales'); 2021: 'Sales workers - Sales Representatives and Agents',Both mapped to 8 major groups,rws_prep.harmonise_occupation
+Organisation size,'I am the only employee' (2020) vs 'I am a sole trader/owner-operator' (2021),Grouped as 'Sole worker' (wording differs: noted),rws_prep.harmonise_org_size
+Gender,"'Rather not say' vs 'I would rather not say'; 'Other' (2021, n=1)","'Prefer not to say' / 'Other'. Gender is described, not analysed",rws_prep.harmonise_gender
+Household,'One  parent family…' has a double space in 2020,Whitespace normalised,rws_prep.harmonise_household
+Remote-time share,"'Rarely or never', 'I would (not have) prefer(red)…', 'Less than 10% of my time', '50% - About half…'","Coded 0, 5, 10…100 (ordinal); grouped None / Less than half / About half / More than half","rws_prep.pct_code, pct_group"
+Productivity,'… 50% less productive … (or less)' (2020) vs '(or worse)' (2021),Coded −50…+50 (% per hour vs workplace); grouped Less / Same / More,rws_prep.productivity_code
+Positive/negative scales,'Strongly Positive' (capital P) etc.,Case standardised; coded 1–5,rws_prep.likert_label
+Agreement scales,Five points,Coded 1 (strongly disagree) to 5 (strongly agree),rws_prep.likert_code
+Post-COVID expectations,"Agree/disagree in 2020, likely/unlikely in 2021",Coded on their own scales; compared only as share positive,rws_prep.LIKELY
+Barrier change (2021),5-point improved/worsened plus 'Not a barrier for me',−2…+2; 'Not a barrier' kept as its own category (not a zero),rws_prep.barrier_change_code
+Pay cut (2021),Stored as a fraction (0.10 = 10%),Multiplied by 100,rws_prep.prepare

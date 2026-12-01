@@ -1,0 +1,14 @@
+check,finding,assessment,treatment
+Records and columns,"1,507 × 73 (2020); 1,512 × 109 (2021)",Matches the brief,None
+Missing-value markers,2020 uses 'NA'; 2021 uses both 'NA' and empty fields,Both mean 'no answer',Both read as missing
+Duplicate Response IDs / duplicate answers,0 / 0 in each file,IDs are 1…n in each file and overlap across files,IDs never used to link years
+Skip-logic blanks,9 blocks traced to their filter questions,All match exactly,Kept missing; denominators = respondents asked
+Undocumented filter,136 (2020) not asked manager status or post-COVID preference; 616 (2021) not asked hybrid-office barriers,Filter unknown,Excluded from those questions only; noted as a limitation
+Inconsistent labels,"Industry, occupation, organisation size, gender, household, productivity, case of scale labels",Section 2.5,Harmonised in rws_prep
+Different response scales,Post-COVID expectation items: agree/disagree (2020) vs likely/unlikely (2021),Not interchangeable,Compared only as share positive
+Corrupted best-worst blocks (2020 barriers),5 of 10 blocks fail validity checks,Duplicated item label; 'most' answers that belong to another block,Scores use only the 5 valid blocks
+Impossible hours,"2020: values < 0 or > 24, rows > 24 h or all zero (11 workplace, 6 remote rows)",Section 2.7,Set to missing
+2021 time-grid blanks,30 workplace and 39 remote rows have a blank whose row already sums to 24,Constant-sum question,Blank = 0
+Duplicated column (2021),Team productivity rated by managers equals their own productivity in 697 of 697 rows,Export error: a copy of the own-productivity column,Not analysed
+Invalid birth years,2 (year 1900),Implausible,Age set to missing
+Extreme pay-cut answers,Some 50–100% answers,Possible but implausible; may be misread question,"Kept; median used, not mean"

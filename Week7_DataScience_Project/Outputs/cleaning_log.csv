@@ -1,0 +1,10 @@
+step,action,variables,records_or_blocks_affected,reason
+1,Renamed columns via a checked specification,All,0,Readable names; protects against a reordered file
+2,Harmonised category labels (Section 2.5),"Industry, occupation, organisation size, gender, household, scales",0,Comparable categories across years
+3,"Coded ordinal answers to numbers (remote share %, productivity %, Likert 1–5)",All ordinal questions,0,Needed for rank tests and descriptive summaries
+4,Set impossible birth years to missing age,birth_year,2,1900 is not a plausible birth year
+5,Set impossible or inconsistent 2020 time rows to missing,hrs_* (2020),17,"Negative, > 24 h, total > 24 h, or all zero"
+6,Filled blanks in 2021 constant-sum time rows with 0,hrs_* (2021),69,The row already adds to 24 h
+7,Excluded invalid best-worst blocks,"bar_most/least blocks 2, 5, 8, 9, 10 (2020)",5,Duplicated item label or misaligned answers
+8,Excluded the duplicated team-productivity column,mgr_team_productivity (2021),697,Copy of own productivity
+9,"No row deleted, no answer imputed",—,0,Missing answers stay missing; every exclusion is per question

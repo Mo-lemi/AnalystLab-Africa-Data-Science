@@ -1,0 +1,129 @@
+figure,value
+n_2020,1507.0
+future_n_2020,1371.0
+future_pct_none_2020,6.491611962071481
+future_pct_less_than_half_2020,31.655725747629468
+future_pct_about_half_2020,22.173595915390226
+future_pct_more_than_half_2020,39.67906637490883
+future_mean_2020,51.137855579868706
+future_median_2020,50.0
+prod_mean_2020,13.025879230258793
+prod_pct_more_2020,53.48374253483743
+prod_pct_less_2020,17.51824817518248
+h2_rho_2020,0.12869793736270466
+h3_chi2_2020,73.66944970714526
+sup_encouraged_pct_agree_2020,76.42276422764228
+sup_prepared_pct_agree_2020,76.6260162601626
+sup_common_pct_agree_2020,76.49051490514906
+sup_permission_pct_agree_2020,80.48780487804876
+sup_collaborate_pct_agree_2020,77.30352303523034
+hrs_wp_commute_mean_2020,1.777351567711808
+hrs_rm_commute_mean_2020,0.6442476697736352
+hrs_wp_work_mean_2020,7.480567802271209
+hrs_rm_work_mean_2020,7.800239840106595
+n_2021,1512.0
+future_n_2021,1512.0
+future_pct_none_2021,7.275132275132275
+future_pct_less_than_half_2021,32.27513227513227
+future_pct_about_half_2021,18.452380952380953
+future_pct_more_than_half_2021,41.9973544973545
+future_mean_2021,51.736111111111114
+future_median_2021,50.0
+prod_mean_2021,17.367724867724867
+prod_pct_more_2021,63.888888888888886
+prod_pct_less_2021,14.285714285714285
+h2_rho_2021,0.16698390492235252
+h3_chi2_2021,160.7486648102815
+sup_encouraged_pct_agree_2021,62.764550264550266
+sup_prepared_pct_agree_2021,69.11375661375662
+sup_common_pct_agree_2021,67.06349206349205
+sup_permission_pct_agree_2021,69.37830687830689
+sup_collaborate_pct_agree_2021,69.77513227513228
+hrs_wp_commute_mean_2021,2.2413161375661375
+hrs_rm_commute_mean_2021,1.1594907407407409
+hrs_wp_work_mean_2021,7.816335978835978
+hrs_rm_work_mean_2021,8.094378306878307
+any_remote_rw_freq_prev_year_2020,83.4107498341075
+any_remote_rw_freq_recent_2020,97.94293297942933
+any_remote_rw_freq_q4_2020_2021,93.58465608465607
+any_remote_rw_freq_recent_2021,90.27777777777779
+wanted_more_prev_year_2020,53.74917053749171
+wanted_more_recent_2020,25.082946250829462
+wanted_more_q4_2020_2021,28.306878306878307
+wanted_more_recent_2021,34.72222222222222
+h1_U,1046751.0
+h1_p_value,0.6429060389263446
+h4_rho,0.41592791172309973
+h4_n,1476.0
+bw_barrier_2020::Difficulty collaborating remotely,0.13271400132714
+bw_barrier_2020::I have tasks that can't be done remotely,0.12972793629727936
+bw_barrier_2020::Feeling left out and/or isolated,0.0617120106171201
+"bw_barrier_2020::IT equipment (computer, printer, etc.)",0.021455430214554302
+bw_barrier_2020::My organisation's software and systems,0.0046449900464499
+bw_barrier_2020::Connectivity (internet connection),0.0037602300376023004
+bw_barrier_2020::Management discourages remote working,-0.007962840079628402
+"bw_barrier_2020::My workspace (e.g. suitable chair, lighting, noise levels, facilities)",-0.0225613802256138
+bw_barrier_2020::Poor management,-0.0336208803362088
+"bw_barrier_2020::My living situation (e.g. location, home size, who I live with)",-0.035169210351692105
+bw_barrier_2020::Lack of remote working skills,-0.06867949568679496
+bw_barrier_2020::Caring responsibilities,-0.18602079186020792
+bw_aspect_2020::My work-life balance,0.3043574430435744
+bw_aspect_2020::Preparing for work and commuting,0.2559168325591683
+bw_aspect_2020::Managing my personal commitments,0.16146870161468702
+bw_aspect_2020::My daily expenses,0.11435523114355231
+bw_aspect_2020::Managing my family responsibilities,0.0780800707808007
+bw_aspect_2020::My job satisfaction,0.0103959301039593
+bw_aspect_2020::My personal relationships,-0.0103959301039593
+bw_aspect_2020::My mental wellbeing,-0.035832780358327807
+bw_aspect_2020::The number of hours I work,-0.09466932094669321
+bw_aspect_2020::My on-the-job learning opportunities,-0.17739438177394382
+bw_aspect_2020::My working relationships,-0.30126078301260784
+bw_aspect_2020::My opportunities to socialise,-0.3050210130502101
+barrier_net_improved_2021::Feeling left out and/or isolated,-7.40740740740741
+barrier_not_a_barrier_2021::Feeling left out and/or isolated,21.428571428571427
+barrier_net_improved_2021::Poor management,8.24829931972789
+barrier_not_a_barrier_2021::Poor management,22.22222222222222
+barrier_net_improved_2021::Tasks that can't be done remotely,8.898678414096917
+barrier_not_a_barrier_2021::Tasks that can't be done remotely,24.933862433862434
+barrier_net_improved_2021::Extra costs,14.249790444258172
+barrier_not_a_barrier_2021::Extra costs,21.097883597883598
+barrier_net_improved_2021::Motivation,14.33046202036022
+barrier_not_a_barrier_2021::Motivation,15.542328042328043
+barrier_net_improved_2021::IT equipment,14.937106918238996
+barrier_not_a_barrier_2021::IT equipment,15.873015873015873
+barrier_net_improved_2021::Management discourages remote working,15.343443354148082
+barrier_not_a_barrier_2021::Management discourages remote working,25.85978835978836
+barrier_net_improved_2021::Cyber security,15.758591785414922
+barrier_not_a_barrier_2021::Cyber security,21.097883597883598
+barrier_net_improved_2021::Difficulty collaborating remotely,16.813450760608486
+barrier_not_a_barrier_2021::Difficulty collaborating remotely,17.394179894179896
+barrier_net_improved_2021::Connectivity,17.733990147783256
+barrier_not_a_barrier_2021::Connectivity,19.444444444444443
+barrier_net_improved_2021::Workspace,17.793880837359097
+barrier_not_a_barrier_2021::Workspace,17.857142857142858
+barrier_net_improved_2021::Living situation,22.18400687876182
+barrier_not_a_barrier_2021::Living situation,23.082010582010582
+barrier_net_improved_2021::Organisation's software and systems,25.7433489827856
+barrier_not_a_barrier_2021::Organisation's software and systems,15.476190476190476
+barrier_net_improved_2021::Caring responsibilities,25.992779783393505
+barrier_not_a_barrier_2021::Caring responsibilities,26.719576719576718
+barrier_net_improved_2021::Lack of remote working skills,26.251180358829085
+barrier_not_a_barrier_2021::Lack of remote working skills,29.96031746031746
+barrier_net_improved_2021::Health and safety when working remotely,28.57142857142857
+barrier_not_a_barrier_2021::Health and safety when working remotely,19.90740740740741
+pct_policy_changed_2021,72.94973544973546
+pct_hybrid_any_2021,60.912698412698404
+pct_onsite_required_yes_2021,50.39682539682539
+pct_onsite_required_unsure_2021,13.095238095238097
+pct_paycut_interested_2021,32.076719576719576
+paycut_median_2021,10.0
+mgr_team_works_well_pct_agree_2021,73.61344537815125
+mgr_easy_contact_pct_agree_2021,71.26050420168067
+mgr_results_focus_pct_agree_2021,68.40336134453781
+mgr_retain_pct_agree_2021,68.40336134453781
+mgr_easy_manage_pct_agree_2021,67.89915966386555
+mgr_prepared_pct_agree_2021,67.05882352941177
+mgr_discretion_pct_agree_2021,64.53781512605042
+mgr_recruit_pct_agree_2021,58.991596638655466
+mgr_poor_performers_pct_agree_2021,48.0672268907563
+mgr_team_productivity_identical_rows,697.0

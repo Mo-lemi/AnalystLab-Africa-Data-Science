@@ -1,0 +1,31 @@
+n_answered,n_items_listed,duplicated_items,answers_not_in_header_most,answers_not_in_header_least,same_item_most_and_least,usable,survey_year,block,header_most_equals_header_least,items
+1507,6,,0,0,0,True,2020,bar 1,True,"Connectivity (internet connection); Feeling left out and/or isolated; Poor management; IT equipment (computer, printer, etc.); Difficulty collaborating remotely; Caring responsibilities"
+1507,6,Lack of motivation,0,0,101,False,2020,bar 2,True,Connectivity (internet connection); Feeling left out and/or isolated; Poor management; Cyber security; Lack of motivation; Lack of motivation
+1507,6,,0,0,0,True,2020,bar 3,True,"Connectivity (internet connection); Feeling left out and/or isolated; Poor management; My organisation's software and systems; My workspace (e.g. suitable chair, lighting, noise levels, facilities); I have tasks that can't be done remotely"
+1507,6,,0,0,0,True,2020,bar 4,True,"Connectivity (internet connection); Feeling left out and/or isolated; Poor management; Lack of remote working skills; My living situation (e.g. location, home size, who I live with); Management discourages remote working"
+1507,6,Lack of motivation,0,0,140,False,2020,bar 5,True,"IT equipment (computer, printer, etc.); Difficulty collaborating remotely; Caring responsibilities; Cyber security; Lack of motivation; Lack of motivation"
+1507,6,,0,0,0,True,2020,bar 6,True,"IT equipment (computer, printer, etc.); Difficulty collaborating remotely; Caring responsibilities; My organisation's software and systems; My workspace (e.g. suitable chair, lighting, noise levels, facilities); I have tasks that can't be done remotely"
+1507,6,,0,0,0,True,2020,bar 7,True,"IT equipment (computer, printer, etc.); Difficulty collaborating remotely; Caring responsibilities; Lack of remote working skills; My living situation (e.g. location, home size, who I live with); Management discourages remote working"
+1507,6,Lack of motivation,1507,0,0,False,2020,bar 8,True,"Cyber security; Lack of motivation; Lack of motivation; My organisation's software and systems; My workspace (e.g. suitable chair, lighting, noise levels, facilities); I have tasks that can't be done remotely"
+1507,6,Lack of motivation,665,0,150,False,2020,bar 9,True,"Cyber security; Lack of motivation; Lack of motivation; Lack of remote working skills; My living situation (e.g. location, home size, who I live with); Management discourages remote working"
+1507,6,,1003,0,0,False,2020,bar 10,True,"My organisation's software and systems; My workspace (e.g. suitable chair, lighting, noise levels, facilities); I have tasks that can't be done remotely; Lack of remote working skills; My living situation (e.g. location, home size, who I live with); Management discourages remote working"
+1507,6,,0,0,0,True,2020,asp 1,True,Managing my family responsibilities; My working relationships; Preparing for work and commuting; The number of hours I work; My work-life balance; My on-the-job learning opportunities
+1507,6,,0,0,0,True,2020,asp 2,True,Managing my family responsibilities; My working relationships; Preparing for work and commuting; Managing my personal commitments; My opportunities to socialise; My mental wellbeing
+1507,6,,0,0,0,True,2020,asp 3,True,Managing my family responsibilities; My working relationships; Preparing for work and commuting; My daily expenses; My personal relationships; My job satisfaction
+1507,6,,0,0,0,True,2020,asp 4,True,The number of hours I work; My work-life balance; My on-the-job learning opportunities; Managing my personal commitments; My opportunities to socialise; My mental wellbeing
+1507,6,,0,0,0,True,2020,asp 5,True,The number of hours I work; My work-life balance; My on-the-job learning opportunities; My daily expenses; My personal relationships; My job satisfaction
+1507,6,,0,0,0,True,2020,asp 6,True,Managing my personal commitments; My opportunities to socialise; My mental wellbeing; My daily expenses; My personal relationships; My job satisfaction
+896,4,,0,0,0,True,2021,hyb 1,True,Noisy work environment; Interruptions; Difficulty collaborating with remote colleagues; Lack of privacy
+896,4,,0,0,0,True,2021,hyb 2,True,Connectivity/internet issues; Lack of appropriate work and meeting spaces; Problems with audio-visual setup; Lack of privacy
+896,4,,0,0,0,True,2021,hyb 3,True,Interruptions; Connectivity/internet issues; Lack of appropriate work and meeting spaces; Difficulty innovating
+896,4,,0,0,0,True,2021,hyb 4,True,Connectivity/internet issues; Difficulty collaborating with remote colleagues; Difficulty innovating; Lack of privacy
+896,4,,0,0,0,True,2021,hyb 5,True,Noisy work environment; Interruptions; Connectivity/internet issues; Difficulty innovating
+896,4,,0,0,0,True,2021,hyb 6,True,Noisy work environment; Interruptions; Lack of appropriate work and meeting spaces; Problems with audio-visual setup
+896,4,,0,0,0,True,2021,hyb 7,True,Interruptions; Connectivity/internet issues; Problems with audio-visual setup; Difficulty collaborating with remote colleagues
+896,4,,0,0,0,True,2021,hyb 8,True,Noisy work environment; Lack of appropriate work and meeting spaces; Difficulty innovating; Lack of privacy
+896,4,,0,0,0,True,2021,hyb 9,True,Noisy work environment; Connectivity/internet issues; Lack of appropriate work and meeting spaces; Difficulty collaborating with remote colleagues
+896,4,,0,0,0,True,2021,hyb 10,True,Interruptions; Problems with audio-visual setup; Difficulty innovating; Lack of privacy
+896,4,,0,0,0,True,2021,hyb 11,True,Lack of appropriate work and meeting spaces; Problems with audio-visual setup; Difficulty collaborating with remote colleagues; Difficulty innovating
+896,4,,0,0,0,True,2021,hyb 12,True,Noisy work environment; Connectivity/internet issues; Problems with audio-visual setup; Lack of privacy
+896,4,,0,0,0,True,2021,hyb 13,True,Interruptions; Lack of appropriate work and meeting spaces; Difficulty collaborating with remote colleagues; Lack of privacy
+896,4,,0,0,0,True,2021,hyb 14,True,Noisy work environment; Problems with audio-visual setup; Difficulty collaborating with remote colleagues; Difficulty innovating

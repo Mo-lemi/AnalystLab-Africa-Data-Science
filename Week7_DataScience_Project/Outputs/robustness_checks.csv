@@ -1,0 +1,17 @@
+check,result,value,baseline,conclusion_unchanged
+'Less than 10%' coded 0 instead of 5,H1 Mann-Whitney p,0.656175590003232,0.6429060389263446,True
+'Less than 10%' coded 0 instead of 5,H2 Spearman ρ (2020),0.1287894715432291,0.12869793736270466,True
+'Less than 10%' coded 0 instead of 5,H2 Spearman ρ (2021),0.1691485392758633,0.16698390492235252,True
+'Less than 10%' coded 10 instead of 5,H1 Mann-Whitney p,0.6250957597163487,0.6429060389263446,True
+'Less than 10%' coded 10 instead of 5,H2 Spearman ρ (2020),0.12832609935323316,0.12869793736270466,True
+'Less than 10%' coded 10 instead of 5,H2 Spearman ρ (2021),0.16394726108139318,0.16698390492235252,True
+H2 excluding respondents with no remote work in the period,H2 Spearman ρ (2020),0.12559232890824115,0.12869793736270466,True
+H2 excluding respondents with no remote work in the period,H2 Spearman ρ (2021),0.13425424709384226,0.16698390492235252,True
+"H3 with all 19 industries (Kruskal-Wallis, no grouping)",H3 p (2020),5.369611093907547e-05,3.2191021191213e-05,True
+"H3 with all 19 industries (Kruskal-Wallis, no grouping)",H3 p (2021),7.888820464736564e-10,1.1190287704936922e-08,True
+2021 re-weighted to the 2020 age × gender mix,% preferring more than half remote (2021),42.729923182744336,41.9973544973545,True
+2021 re-weighted to the 2020 age × gender mix,% feeling more productive (2021),62.91466760764533,63.888888888888886,True
+Commute difference without extreme answers (> Q3 + 3 IQR),"Mean remote − workplace commute, h (2020)",-1.1777209944751381,-1.133994655978624,True
+Commute difference without extreme answers (> Q3 + 3 IQR),"Mean remote − workplace commute, h (2021)",-1.2547659574468086,-1.0818253968253968,True
+Ordinal regression adjusted for 8 respondent characteristics,"Year odds ratio, post-COVID preference",1.053414112706997,1.0301234616893928,True
+Ordinal regression adjusted for 8 respondent characteristics,"Year odds ratio, self-reported productivity",1.3678491462626232,1.422877187456787,True

@@ -1,0 +1,14 @@
+topic,2020 survey,2021 survey,difference,decision
+Post-COVID preferred remote share,"'Imagine that COVID-19 is cured… how much of your time would you prefer to work remotely?' (asked of 1,371; 136 not asked)","Same question, 'work time', plus the note '1 day = 20%' (all 1,512)",Wording near-identical; same 12 answer options; 2020 has 136 respondents not asked,Directly comparable
+"Self-reported productivity (remote vs workplace, per hour)",Identical definition and 11 options,Identical; top option ends '(or worse)' instead of '(or less)',Label only,Directly comparable
+Organisational support (5 statements),Agreement about the last 3 months (2020 also asks about 'last year'),Same 5 statements about the last 6 months,Reference period 3 vs 6 months; 2020 skips people who rarely/never worked remotely (31),Comparable with a reference-period caveat
+Expectations if COVID-19 is eradicated (3 statements),'How likely…' but answered on an agree/disagree scale,'How likely…' answered on a likely/unlikely scale,Different response scales,"Compare direction only (share positive), not scale points"
+Current remote-working frequency,Last 3 months; and 'last year' (assumed 2019),Oct–Dec 2020; and 'this year' (2021 so far),Different reference periods,"Not equivalent: described side by side, not tested"
+Preferred remote share in a past period,Last year; last 3 months,Oct–Dec 2020; this year,Different reference periods,Compare only the within-year gap (preferred − actual)
+"Time allocation, workplace day and remote day","4 activities, no sum constraint (no sleep)","5 activities incl. sleep, 'should add to 24 hours'",Different instrument,"Compare commuting and working hours, and remote-minus-workplace differences; not personal/caring totals"
+Barriers to remote working,Best-worst choice: most and least significant in 10 blocks of 6,Whether 16 barriers improved or worsened in the last 6 months,Different question type,Not comparable; analysed separately
+Would recommend remote working,Last year and last 3 months,Not asked,—,2020 only
+Best and worst aspects of remote working,"Best-worst choice, 12 aspects",Not asked,—,2020 only
+"Employer policy, hybrid work, pay cut, wellbeing, management of remote staff",Not asked,Asked,—,2021 only
+Manager status,"Asked of 1,371 (136 not asked)",Asked of all,Wording 'occupation' vs 'job',Comparable
+"Demographics (birth year, gender, industry, occupation, organisation size, household, tenure, Metro/Regional)",Asked,Asked,Industry labels drop 'Services'; occupation given as major group (2020) or major–minor (2021); sole-worker wording differs,Comparable after harmonisation

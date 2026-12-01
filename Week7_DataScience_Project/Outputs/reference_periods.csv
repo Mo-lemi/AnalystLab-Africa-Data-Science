@@ -1,0 +1,9 @@
+survey_year,variables,reference in the question,interpretation
+2020,rw_freq_prev_year / rw_pref_prev_year,'last year',"The calendar year before the survey (assumed 2019, before COVID-19)"
+2020,rw_freq_recent / rw_pref_recent; support statements,'the last 3 months',"Mid-2020, during COVID-19 restrictions (assumed from the survey year)"
+2020,rw_pref_future,"'Going forward', if COVID-19 is cured or eradicated",Hypothetical future
+2021,rw_freq_q4_2020 / rw_pref_q4_2020,'last quarter of last year',October–December 2020 (stated in the question)
+2021,rw_freq_recent / rw_pref_recent,'this year',2021 to the survey date
+2021,support statements; hybrid work; barrier change,'the last 6 months' / 'past 6 months',About the 6 months before the survey
+2021,time allocation,'Think about your experience this year',2021 to the survey date
+2021,rw_pref_future,"'Going forward', if COVID-19 is cured or eradicated",Hypothetical future

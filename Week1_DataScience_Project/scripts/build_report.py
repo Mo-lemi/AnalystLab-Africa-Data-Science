@@ -3,7 +3,7 @@
 Run from the project folder after executing Week1_EDA.ipynb:
     python scripts/build_report.py
 
-Numbers come from Cleaned_Data/kpis.json and Cleaned_Data/insights.json, and charts from
+Numbers come from Outputs/kpis.json and Outputs/insights.json, and charts from
 Visualizations/, so the report always matches the latest notebook run.
 """
 import json
@@ -22,7 +22,8 @@ from reportlab.platypus import (Image, KeepTogether, ListFlowable, ListItem, Par
                                 SimpleDocTemplate, Spacer, Table, TableStyle)
 
 ROOT = Path(__file__).resolve().parents[1]
-CLEAN, VIZ = ROOT / "Cleaned_Data", ROOT / "Visualizations"
+RAW, CLEAN = ROOT / "Data", ROOT / "Data" / "Cleaned"
+OUTPUTS, VIZ = ROOT / "Outputs", ROOT / "Visualizations"
 OUT = ROOT / "EDA_Report.pdf"
 
 # DejaVu Sans ships with matplotlib and includes the naira sign (₦), which Helvetica lacks.
@@ -101,9 +102,9 @@ def footer(canvas, doc):
 
 
 def build():
-    kpi = json.loads((CLEAN / "kpis.json").read_text(encoding="utf-8"))
-    ins = json.loads((CLEAN / "insights.json").read_text(encoding="utf-8"))
-    raw_rows = {name: len(pd.read_csv(ROOT.parent / "data" / f, encoding="utf-8-sig")) for name, f in {
+    kpi = json.loads((OUTPUTS / "kpis.json").read_text(encoding="utf-8"))
+    ins = json.loads((OUTPUTS / "insights.json").read_text(encoding="utf-8"))
+    raw_rows = {name: len(pd.read_csv(RAW / f, encoding="utf-8-sig")) for name, f in {
         "Customers": "ALA_ShopSmart_Customers.csv", "Products": "ShopSmart_Products.csv",
         "Orders": "ShopSmart_Orders.csv", "Order_Items": "ShopSmart_Order_Items.csv",
         "Stores": "ShopSmart_Stores.csv", "Returns": "ShopSmart_Returns.csv",
@@ -184,7 +185,7 @@ def build():
 
     # ---- Cleaning -----------------------------------------------------------------------
     s += [p("3. Data Cleaning Process", "h1"),
-          p("Every step is logged in <i>Cleaned_Data/cleaning_log.csv</i>. The raw files were never modified."),
+          p("Every step is logged in <i>Outputs/cleaning_log.csv</i>. The raw files were never modified."),
           table([
               ["Issue found", "Evidence", "Action"],
               ["Column names inconsistent", "Mixed case (Customer_ID)", "Renamed to snake_case"],

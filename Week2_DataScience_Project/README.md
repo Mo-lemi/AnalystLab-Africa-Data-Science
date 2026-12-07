@@ -30,6 +30,7 @@ This project turns 918 raw patient records into a clean, encoded, scaled, machin
 ```
 Week2_DataScience_Project/
 ├── Week2_Feature_Engineering.ipynb   # full workflow, executed, with outputs
+├── heart_prep.py                     # preprocessing functions used by the notebook
 ├── Data/
 │   ├── heart.csv                     # original Kaggle dataset
 │   ├── heart_cleaned.csv             # cleaned, imputed, capped, engineered (human-readable)
@@ -38,9 +39,13 @@ Week2_DataScience_Project/
 │   └── heart_ml_ready.csv            # both parts with a split column
 ├── Visualizations/                   # 10 charts from the notebook (PNG)
 ├── Reports/
-│   ├── Business_Understanding_Report.docx / .pdf
-│   └── Data_Preprocessing_Report.docx / .pdf
-├── scripts/                          # rebuild the Word reports from the charts (Node.js)
+│   ├── Business_Understanding_Report.pdf
+│   └── Data_Preprocessing_Report.pdf
+├── scripts/                          # rebuild the reports from the charts (Node.js)
+├── tests/
+│   └── test_heart_prep.py            # unit tests for heart_prep
+├── validation/
+│   └── independent_check.py          # rebuilds the pipeline without pandas or scikit-learn
 ├── requirements.txt
 └── README.md
 ```
@@ -55,26 +60,63 @@ Week2_DataScience_Project/
 | 4 | Age vs max heart rate (scatter plot) | 9 | Correlation heatmap |
 | 5 | Engineered features vs diagnosis | 10 | Feature importance (MI and random forest) |
 
-## How to run
-
-**Google Colab (how this notebook was run):** File → Upload notebook → `Week2_Feature_Engineering.ipynb` → Runtime → Run all. The dataset is read from this repository on GitHub, and the last cell downloads the generated CSVs and charts as a zip.
-
-**Locally:**
+## How to reproduce
 
 ```bash
 # from the repository root
 python -m venv .venv
-.venv\Scripts\activate                 # Windows  (source .venv/bin/activate on macOS/Linux)
+source .venv/bin/activate              # Windows: .venv\Scripts\activate
 pip install -r Week2_DataScience_Project/requirements.txt
+
 cd Week2_DataScience_Project
-jupyter notebook Week2_Feature_Engineering.ipynb
+python -m nbconvert --to notebook --execute --inplace Week2_Feature_Engineering.ipynb   # or open it and Run All
 ```
 
-**Rebuild the reports** (needs Node.js; PDF export needs Microsoft Word on Windows):
+The random seed is fixed (42), so every run gives the same split, importances and output files. The
+notebook also runs in Google Colab: if `Data/heart.csv` is not next to it, it reads the file from this
+repository on GitHub, and its last cell downloads the outputs as a zip.
+
+**Unit tests** (`python -m pytest`) cover `heart_prep.py`: hidden zeros, engineered features and their
+boundaries, imputation from training medians only, IQR fences and capping, and both feature-drop rules.
+Result: **14 passed**.
+
+**Independent check** (needs only Python 3, no packages; run after the notebook):
+
+```bash
+python validation/independent_check.py
+```
+
+It rebuilds the preprocessing from `Data/heart.csv` with Python's standard library: training-set medians,
+IQR fences and RobustScaler parameters are all recomputed from scratch. It then compares every value with
+the saved CSVs and checks the figures quoted in Key findings above. Agreement on all 918 patients
+confirms that nothing was learned from the test set. Result: **31 passed, 0 failed**.
+
+**Rebuild the reports** (needs Node.js; the PDF export needs Microsoft Word on Windows):
 
 ```bash
 cd Week2_DataScience_Project/scripts
 npm install
-npm run build
-powershell -File export_pdf.ps1
+npm run build                          # writes the .docx reports
+powershell -File export_pdf.ps1        # exports them to PDF
 ```
+
+## Limitations
+
+- 918 patients from five combined source studies: findings describe this sample and may not hold for
+  other populations.
+- The cholesterol gaps are not random (patients with missing cholesterol have far more heart disease),
+  so the imputed values are an approximation. The `cholesterol_missing` flag keeps that signal for a model.
+- The baseline logistic regression only checks that feature selection loses no signal. It is not a tuned
+  or validated predictive model.
+
+## Responsible data handling
+
+The dataset is public and anonymised: it has no names or identifiers, only clinical measurements. The
+analysis makes no clinical claims, and a model built on it would need clinical validation before any use.
+
+## Attribution
+
+- **Data:** [Heart Failure Prediction](https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction)
+  by fedesoriano on Kaggle (Open Database License), combined from five UCI heart-disease datasets.
+- **Tools:** Python, pandas, NumPy, Matplotlib, seaborn, scikit-learn and pytest; the reports are generated
+  with [docx](https://www.npmjs.com/package/docx) for Node.js. No external code was copied.

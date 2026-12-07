@@ -16,6 +16,7 @@ Colours (same validated palette as Week 6):
 
 from __future__ import annotations
 
+import warnings
 from pathlib import Path
 
 import matplotlib as mpl
@@ -151,7 +152,10 @@ def save(fig: go.Figure, name: str, width: int = 1000, height: int = 560, show: 
         title=dict(yref="container", y=1 - 26 / height, yanchor="top", x=0.012, xref="container"),
         legend=dict(yref="container", y=1 - 84 / height, yanchor="top", traceorder="normal"),
     )
-    fig.write_image(VIS_DIR / f"{name}.png", width=width, height=height, scale=2)
+    with warnings.catch_warnings():
+        # plotly passes browser options that kaleido's shared server ignores; harmless, so not shown
+        warnings.filterwarnings("ignore", message="The kopts argument is ignored", category=UserWarning)
+        fig.write_image(VIS_DIR / f"{name}.png", width=width, height=height, scale=2)
     html = fig.to_html(include_plotlyjs="cdn", full_html=True,
                        config={"displaylogo": False, "responsive": True})
     (HTML_DIR / f"{name}.html").write_text(html, encoding="utf-8")

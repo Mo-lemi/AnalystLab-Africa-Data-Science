@@ -187,6 +187,7 @@ These are outputs offered for reuse. No other track's work was consumed.
 
 ## Responsible data handling
 
+- The raw survey files are anonymous. They contain no names, contact details or addresses, location is recorded only as metro or regional, and `Response ID` is just a row number. They are included so the analysis can be reproduced; the findings are reported only in aggregate.
 - Outputs are **aggregate only**. No Response IDs or birth years leave the notebook (an automated check enforces this), and no published subgroup percentage rests on fewer than 10 respondents.
 - Gender is described for sample composition only and is not used for subgroup findings.
 - The raw files are never modified, and their SHA-256 hashes are checked at the start and the end of every run.

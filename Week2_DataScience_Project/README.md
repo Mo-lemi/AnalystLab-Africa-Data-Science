@@ -7,13 +7,11 @@ This project turns 918 raw patient records into a clean, encoded, scaled, machin
 
 ## Key findings
 
-| | Finding |
-|---|---|
-| 🩺 | **172 cholesterol values (19%) were hidden as 0.** Those patients have an **88% heart-disease rate vs 48%**, so the gaps were imputed *and* kept as a `cholesterol_missing` flag |
-| 📈 | Strongest predictors: **flat ST slope** (83% disease vs 20% for upward), **asymptomatic chest pain** (79%), **exercise angina** (85% vs 35%), ST depression and low max heart rate |
-| ✂️ | Outliers are clinically plausible, so they were **capped at the IQR fences** instead of deleted: every patient kept |
-| 🔁 | Two engineered features were **redundant** with their source columns (r = 0.95, 0.94) and were removed; **resting ECG** carried almost no signal and was dropped |
-| ✅ | **19 → 14 features with no loss of signal:** baseline logistic regression ROC AUC 0.930 → 0.930 (5-fold CV) |
+- **172 cholesterol values (19%) were hidden as 0.** Those patients have an **88% heart-disease rate vs 48%**, so the gaps were imputed *and* kept as a `cholesterol_missing` flag
+- Strongest predictors: **flat ST slope** (83% disease vs 20% for upward), **asymptomatic chest pain** (79%), **exercise angina** (85% vs 35%), ST depression and low max heart rate
+- Outliers are clinically plausible, so they were **capped at the IQR fences** instead of deleted: every patient kept
+- Two engineered features were **redundant** with their source columns (r = 0.95, 0.94) and were removed; **resting ECG** carried almost no signal and was dropped
+- **19 → 14 features with no loss of signal:** baseline logistic regression ROC AUC 0.930 → 0.930 (5-fold CV)
 
 ## Pipeline
 

@@ -9,15 +9,13 @@
 
 ## Key findings
 
-| | Finding |
-|---|---|
-| 🕗 | **The time of day is the strongest driver of load.** Every zone bottoms out at 06:00 to 07:00 and peaks at **20:00**. The daily cycle accounts for 84% of the variation in Zone 1's hourly load and 70% in Zone 2's (MSTL seasonal strength ≥ 0.97) |
-| ⚡ | **Zone 1 is the largest zone; Zone 3 is the most volatile.** Zone 1 averages 32.3 MW (45% of the total) and is the highest zone on all 364 days. Zone 3 averages 17.8 MW, but its CV of 0.37 is 1.5 to 1.7 times the others' and its load factor is only 0.38 |
-| ☀️ | **Summer is the peak season.** All zones peak in July or August. Zone 3's July load is 58% above its annual average and 2.6 times its December load |
-| 🌡️ | **Temperature matters mainly through the season.** Above a daily mean of about 20 °C, total load rises about 2.6 MW per °C. With month, Ramadan and holidays controlled (OLS with HAC errors), the effect disappears in Zones 1 and 2 but remains in **Zone 3 (+100 kW per °C, p < 0.001)**. Humidity and wind show no association that survives the seasonal controls |
-| 🌙 | **Ramadan reshapes the day.** Night-time load (01:00 to 03:59) was 45% higher during Ramadan than in the three weeks before. Public holidays are among the most unusual days (80% flagged, against 23% of other days) |
-| 🔀 | **The zones changed composition after the summer.** At the same mild temperatures, autumn load was 34% lower than spring in Zone 3 and 26% higher in Zone 2. Together with a visible load transfer on 20 April, this points to load being moved between zones, not to weather |
-| ✅ | **Validated:** 88 of 88 key figures match an independent standard-library recalculation; 24 unit tests pass; conclusions hold with spike readings removed, without Ramadan, without holidays and with median aggregation |
+- **The time of day is the strongest driver of load.** Every zone bottoms out at 06:00 to 07:00 and peaks at **20:00**. The daily cycle accounts for 84% of the variation in Zone 1's hourly load and 70% in Zone 2's (MSTL seasonal strength ≥ 0.97)
+- **Zone 1 is the largest zone; Zone 3 is the most volatile.** Zone 1 averages 32.3 MW (45% of the total) and is the highest zone on all 364 days. Zone 3 averages 17.8 MW, but its CV of 0.37 is 1.5 to 1.7 times the others' and its load factor is only 0.38
+- **Summer is the peak season.** All zones peak in July or August. Zone 3's July load is 58% above its annual average and 2.6 times its December load
+- **Temperature matters mainly through the season.** Above a daily mean of about 20 °C, total load rises about 2.6 MW per °C. With month, Ramadan and holidays controlled (OLS with HAC errors), the effect disappears in Zones 1 and 2 but remains in **Zone 3 (+100 kW per °C, p < 0.001)**. Humidity and wind show no association that survives the seasonal controls
+- **Ramadan reshapes the day.** Night-time load (01:00 to 03:59) was 45% higher during Ramadan than in the three weeks before. Public holidays are among the most unusual days (80% flagged, against 23% of other days)
+- **The zones changed composition after the summer.** At the same mild temperatures, autumn load was 34% lower than spring in Zone 3 and 26% higher in Zone 2. Together with a visible load transfer on 20 April, this points to load being moved between zones, not to weather
+- **Validated:** 88 of 88 key figures match an independent standard-library recalculation; 24 unit tests pass; conclusions hold with spike readings removed, without Ramadan, without holidays and with median aggregation
 
 ## Project structure
 

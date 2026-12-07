@@ -9,17 +9,15 @@
 
 ## Key findings
 
-| | Finding |
-|---|---|
-| 🏠 | **Employees want hybrid, and the two samples agree.** If COVID-19 were eradicated, 50% remote was the most common preference. 40% (2020) and 42% (2021) wanted more than half of their time remote, and only 6–7% wanted none. **No year difference:** Mann-Whitney p = 0.64, r = 0.01; adjusted odds ratio 1.05 (95% CI 0.92–1.20) |
-| ⚡ | **Most believe they are at least as productive remotely.** 54% (2020) and 64% (2021) say they are more productive per hour. The 2021 sample is higher even after adjusting for its different make-up (OR 1.37, 1.20–1.56). The link with how much people actually work remotely is weak (ρ = 0.13 and 0.17) |
-| 🤝 | **Support goes with advocacy and satisfaction.** Organisational encouragement and recommending remote work: ρ = 0.42, the strongest tested association (83% of those encouraged would recommend it, against 44% of those not). The support index and "the policy suits me" (2021): ρ = 0.57. The 2021 sample reported 7–14 points less support than the 2020 sample did for mid-2020 |
-| 🧱 | **Collaboration and isolation are the persistent barriers.** They ranked highest in 2020 (best-worst scores). In 2021, isolation was the only one of 16 barriers that more people said had *worsened* than improved (31% against 23%). Collaborating with remote colleagues was also the top barrier in the office. The worst aspects of remote work: socialising, working relationships and learning |
-| 🚌 | **A remote day frees about 1.1 hours of commuting** in both samples, mostly reallocated to personal and family time |
-| 👔 | **Managers prefer less remote time than their staff** (both samples, r = −0.14 and −0.16). In 2021, 68% say remote work helps retention, but only 48% find poor performers easy to manage remotely |
-| 📋 | **2021 policy:** 73% saw a policy update and 61% had worked part-day hybrid. 50% have an attendance rule and **13% are unsure** whether they do. 69% feel positive about their policy, and choosing *how much* to work remotely is the feature most linked to it suiting them (ρ = 0.57) |
-| 🧹 | **Data quality:** 5 of 10 barrier blocks in 2020 are corrupted (an item listed twice; "most" answers shifted to the wrong block). The 2021 "team productivity" column is a copy of managers' own answers in all 697 rows. Two filters are undocumented (136 and 616 respondents). Category labels and one scale differ between years. All of these were found, documented and contained |
-| ✅ | **Validated:** 128 of 128 key figures match an independent standard-library recalculation, 40 unit tests pass, and all 16 robustness checks leave the conclusions unchanged |
+- **Employees want hybrid, and the two samples agree.** If COVID-19 were eradicated, 50% remote was the most common preference. 40% (2020) and 42% (2021) wanted more than half of their time remote, and only 6–7% wanted none. **No year difference:** Mann-Whitney p = 0.64, r = 0.01; adjusted odds ratio 1.05 (95% CI 0.92–1.20)
+- **Most believe they are at least as productive remotely.** 54% (2020) and 64% (2021) say they are more productive per hour. The 2021 sample is higher even after adjusting for its different make-up (OR 1.37, 1.20–1.56). The link with how much people actually work remotely is weak (ρ = 0.13 and 0.17)
+- **Support goes with advocacy and satisfaction.** Organisational encouragement and recommending remote work: ρ = 0.42, the strongest tested association (83% of those encouraged would recommend it, against 44% of those not). The support index and "the policy suits me" (2021): ρ = 0.57. The 2021 sample reported 7–14 points less support than the 2020 sample did for mid-2020
+- **Collaboration and isolation are the persistent barriers.** They ranked highest in 2020 (best-worst scores). In 2021, isolation was the only one of 16 barriers that more people said had *worsened* than improved (31% against 23%). Collaborating with remote colleagues was also the top barrier in the office. The worst aspects of remote work: socialising, working relationships and learning
+- **A remote day frees about 1.1 hours of commuting** in both samples, mostly reallocated to personal and family time
+- **Managers prefer less remote time than their staff** (both samples, r = −0.14 and −0.16). In 2021, 68% say remote work helps retention, but only 48% find poor performers easy to manage remotely
+- **2021 policy:** 73% saw a policy update and 61% had worked part-day hybrid. 50% have an attendance rule and **13% are unsure** whether they do. 69% feel positive about their policy, and choosing *how much* to work remotely is the feature most linked to it suiting them (ρ = 0.57)
+- **Data quality:** 5 of 10 barrier blocks in 2020 are corrupted (an item listed twice; "most" answers shifted to the wrong block). The 2021 "team productivity" column is a copy of managers' own answers in all 697 rows. Two filters are undocumented (136 and 616 respondents). Category labels and one scale differ between years. All of these were found, documented and contained
+- **Validated:** 128 of 128 key figures match an independent standard-library recalculation, 40 unit tests pass, and all 16 robustness checks leave the conclusions unchanged
 
 ## Project structure
 

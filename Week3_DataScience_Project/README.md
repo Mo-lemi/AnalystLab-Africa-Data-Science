@@ -9,14 +9,12 @@ The analysis covers 27,891 encounters for 974 patients. Because a handful of pat
 
 ## Key findings
 
-| | Finding |
-|---|---|
-| 💲 | **Claim costs are extremely skewed:** mean $3,640 vs median $279, largest claim $641,883. Averages misrepresent typical cost |
-| 🏥 | **Encounter class has a large effect on cost** (Kruskal-Wallis on patient-level values, H = 363, p ≈ 3 × 10⁻⁷⁶, ε² = 0.15). Emergency, wellness and inpatient claims are reliably higher than ambulatory, outpatient and urgent care claims |
-| 🔧 | **Procedures drive the high claims:** urgent care median $22,598 with a procedure vs $143 without; urgent care is 13% of encounters but 23% of claim value |
-| 🔁 | **A few patients dominate volume:** 5% of emergency patients make 62% of emergency visits, so the typical ER *visit* costs $146 while the typical ER *patient's* claim is $2,758 |
-| ⏱️ | **Duration is a weak cost signal:** Spearman ρ = 0.48 in ambulatory care (0.53 within the same encounter type), mostly explained by encounter type in outpatient care, and not established for emergency. Recorded durations are mostly fixed templates |
-| ✅ | **Validated:** 29 of 29 key figures match an independent standard-library recalculation, which also caught and fixed two real tolerance errors |
+- **Claim costs are extremely skewed:** mean $3,640 vs median $279, largest claim $641,883. Averages misrepresent typical cost
+- **Encounter class has a large effect on cost** (Kruskal-Wallis on patient-level values, H = 363, p ≈ 3 × 10⁻⁷⁶, ε² = 0.15). Emergency, wellness and inpatient claims are reliably higher than ambulatory, outpatient and urgent care claims
+- **Procedures drive the high claims:** urgent care median $22,598 with a procedure vs $143 without; urgent care is 13% of encounters but 23% of claim value
+- **A few patients dominate volume:** 5% of emergency patients make 62% of emergency visits, so the typical ER *visit* costs $146 while the typical ER *patient's* claim is $2,758
+- **Duration is a weak cost signal:** Spearman ρ = 0.48 in ambulatory care (0.53 within the same encounter type), mostly explained by encounter type in outpatient care, and not established for emergency. Recorded durations are mostly fixed templates
+- **Validated:** 29 of 29 key figures match an independent standard-library recalculation, which also caught and fixed two real tolerance errors
 
 ## Project structure
 

@@ -10,14 +10,12 @@ segmentation.
 
 ## Key findings
 
-| | Finding |
-|---|---|
-| 💰 | **₦2.25B revenue** from 16,529 completed orders (AOV ₦136K), but **only 1 in 3 orders completes**. Cancelled and pending orders hold ₦4.57B. |
-| 📉 | **27% of completed order lines sold below cost**, losing ₦226M. The top 10 products by revenue and by profit have no products in common. |
-| 🏬 | Stores, categories, months and customer segments perform **very evenly**. The best store (Lagos STR003) leads mainly because it completes more of its orders. |
-| 👥 | Gold, Silver and Bronze members **spend the same**. RFM segmentation shows that purchase frequency is what drives customer value. |
-| 📦 | **₦3.17B of stock at cost**: 417 of 500 items are overstocked, and only 21 need restocking. |
-| ⚠️ | The data is complete but **inconsistent**: discounts were misapplied, regions contradict states, and half the returns are dated before their order. |
+- **₦2.25B revenue** from 16,529 completed orders (AOV ₦136K), but **only 1 in 3 orders completes**. Cancelled and pending orders hold ₦4.57B.
+- **27% of completed order lines sold below cost**, losing ₦226M. The top 10 products by revenue and by profit have no products in common.
+- Stores, categories, months and customer segments perform **very evenly**. The best store (Lagos STR003) leads mainly because it completes more of its orders.
+- Gold, Silver and Bronze members **spend the same**. RFM segmentation shows that purchase frequency is what drives customer value.
+- **₦3.17B of stock at cost**: 417 of 500 items are overstocked, and only 21 need restocking.
+- The data is complete but **inconsistent**: discounts were misapplied, regions contradict states, and half the returns are dated before their order.
 
 ## Project structure
 

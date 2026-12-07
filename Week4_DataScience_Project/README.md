@@ -9,15 +9,13 @@
 
 ## Key findings
 
-| | Finding |
-|---|---|
-| 📈 | **Complaint volume nearly doubled and has not fallen back:** about 590 a month in 2019, 1,141 in 2023. Significant rises in 2020, 2021 and 2022 (Kruskal-Wallis ε² = 0.78; Sen's slope +102 a month per year) |
-| 🏦 | **Two products account for two-thirds of complaints:** checking/savings 39.7%, credit/prepaid card 25.9%. "Managing an account" alone is 24.2% |
-| 🔄 | **The mix is shifting:** mortgage share fell from 23% to 4%; credit reporting, fraud or scam, getting a credit card and opening an account gained share |
-| ⏱️ | **Timeliness fell sharply in 2021:** the untimely rate went from 0.7% (2020) to 11.0% (2021), 16 times higher, across every product except mortgages. It was 4.4% in 2022 and is provisionally 6.8% in 2023 |
-| 💵 | **Recorded response depends on product** (Cramér's V = 0.21): monetary relief closes 33% of checking/savings complaints but 4% of credit reporting ones, reflecting the remedy each product allows |
-| 📨 | **CFPB forwarding is fast (79.4% same day), and its speed depends on channel, not product:** referrals are forwarded the same day only 22–46% of the time, against 87–93% for web complaints |
-| ✅ | **Validated:** 38 of 38 key figures match an independent standard-library recalculation; 22 unit tests pass; conclusions hold with look-alike rows removed, without July 2023, and for web complaints only |
+- **Complaint volume nearly doubled and has not fallen back:** about 590 a month in 2019, 1,141 in 2023. Significant rises in 2020, 2021 and 2022 (Kruskal-Wallis ε² = 0.78; Sen's slope +102 a month per year)
+- **Two products account for two-thirds of complaints:** checking/savings 39.7%, credit/prepaid card 25.9%. "Managing an account" alone is 24.2%
+- **The mix is shifting:** mortgage share fell from 23% to 4%; credit reporting, fraud or scam, getting a credit card and opening an account gained share
+- **Timeliness fell sharply in 2021:** the untimely rate went from 0.7% (2020) to 11.0% (2021), 16 times higher, across every product except mortgages. It was 4.4% in 2022 and is provisionally 6.8% in 2023
+- **Recorded response depends on product** (Cramér's V = 0.21): monetary relief closes 33% of checking/savings complaints but 4% of credit reporting ones, reflecting the remedy each product allows
+- **CFPB forwarding is fast (79.4% same day), and its speed depends on channel, not product:** referrals are forwarded the same day only 22–46% of the time, against 87–93% for web complaints
+- **Validated:** 38 of 38 key figures match an independent standard-library recalculation; 22 unit tests pass; conclusions hold with look-alike rows removed, without July 2023, and for web complaints only
 
 ## Project structure
 

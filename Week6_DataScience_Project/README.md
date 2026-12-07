@@ -11,16 +11,14 @@
 
 ## Key findings
 
-| | Finding |
-|---|---|
-| ⚖️ | **The stocks differ in risk, not in average daily return.** Annualised volatility runs from 14% (JNJ) to 30% (AMZN), and 14 of 15 pairs differ significantly (Brown-Forsythe p < 10⁻⁴⁰). The paired test can detect a difference in typical daily return, but it is negligible (Kendall's W = 0.003) |
-| 🎲 | **Large total returns are hard to tell from luck at the daily level.** AMZN +194%, AAPL +114%, JPM +84%, JNJ +53%, WMT +25% and XOM −16%, yet no mean daily return differs from zero on the HAC t-test after Holm correction (only AMZN's rank-based test is borderline, p = 0.048). Four years can only detect mean daily returns of 0.08% to 0.16% |
-| 📊 | **Volume goes with the size of moves, not their direction.** Relative volume and absolute return: Spearman ρ = 0.35 to 0.46, all p < 10⁻²⁵, and the busiest tenth of days move 3.7 to 6.3 times as much as the quietest. Relative volume and signed return: \|ρ\| < 0.07, not significant |
-| 🔗 | **Weak-to-moderate co-movement that rises in sell-offs.** Pairwise ρ = 0.23 to 0.47. JPM–XOM and AAPL–AMZN are the most similar pairs, and WMT is the least connected. Correlation with the market peaked at 0.7 to 0.9 in the 2015–16 sell-off and fell to 0.1 to 0.2 for four stocks in calm 2017 |
-| 🌊 | **Volatility clusters, but direction is unpredictable.** Strong ARCH effects for JPM, JNJ, XOM and the market. Returns show no significant autocorrelation, no day-of-week or month effect, and no stable seasonality (STL seasonal strength ≤ 0.11). In 2017, out of sample, no model significantly beat "tomorrow = today" |
-| 🏛️ | **Market-wide:** the highest close was PCLN \$2,049 and the lowest CHK \$1.59. Among the 479 complete histories, NVDA had the highest return (+1,120%) and CHK the lowest (−85%). Riskier stocks did **not** earn more over these four years (ρ = −0.19) |
-| 🧹 | **Data quality:** every check in the brief was confirmed (11/8/8 missing open/high/low, 4 zero-volume rows, 0 duplicates, 26 incomplete histories). Five further issue types were found and handled: price errors on 14 Sep 2017 and LNT's unadjusted split, inconsistent OHLC rows, gaps inside histories, unadjusted spin-offs, and survivorship bias |
-| ✅ | **Validated:** 172 of 172 key figures match an independent standard-library recalculation, 26 unit tests pass, and the conclusions hold with log returns, without extreme days and in each half of the period |
+- **The stocks differ in risk, not in average daily return.** Annualised volatility runs from 14% (JNJ) to 30% (AMZN), and 14 of 15 pairs differ significantly (Brown-Forsythe p < 10⁻⁴⁰). The paired test can detect a difference in typical daily return, but it is negligible (Kendall's W = 0.003)
+- **Large total returns are hard to tell from luck at the daily level.** AMZN +194%, AAPL +114%, JPM +84%, JNJ +53%, WMT +25% and XOM −16%, yet no mean daily return differs from zero on the HAC t-test after Holm correction (only AMZN's rank-based test is borderline, p = 0.048). Four years can only detect mean daily returns of 0.08% to 0.16%
+- **Volume goes with the size of moves, not their direction.** Relative volume and absolute return: Spearman ρ = 0.35 to 0.46, all p < 10⁻²⁵, and the busiest tenth of days move 3.7 to 6.3 times as much as the quietest. Relative volume and signed return: |ρ| < 0.07, not significant
+- **Weak-to-moderate co-movement that rises in sell-offs.** Pairwise ρ = 0.23 to 0.47. JPM–XOM and AAPL–AMZN are the most similar pairs, and WMT is the least connected. Correlation with the market peaked at 0.7 to 0.9 in the 2015–16 sell-off and fell to 0.1 to 0.2 for four stocks in calm 2017
+- **Volatility clusters, but direction is unpredictable.** Strong ARCH effects for JPM, JNJ, XOM and the market. Returns show no significant autocorrelation, no day-of-week or month effect, and no stable seasonality (STL seasonal strength ≤ 0.11). In 2017, out of sample, no model significantly beat "tomorrow = today"
+- **Market-wide:** the highest close was PCLN \$2,049 and the lowest CHK \$1.59. Among the 479 complete histories, NVDA had the highest return (+1,120%) and CHK the lowest (−85%). Riskier stocks did **not** earn more over these four years (ρ = −0.19)
+- **Data quality:** every check in the brief was confirmed (11/8/8 missing open/high/low, 4 zero-volume rows, 0 duplicates, 26 incomplete histories). Five further issue types were found and handled: price errors on 14 Sep 2017 and LNT's unadjusted split, inconsistent OHLC rows, gaps inside histories, unadjusted spin-offs, and survivorship bias
+- **Validated:** 172 of 172 key figures match an independent standard-library recalculation, 26 unit tests pass, and the conclusions hold with log returns, without extreme days and in each half of the period
 
 ## Project structure
 

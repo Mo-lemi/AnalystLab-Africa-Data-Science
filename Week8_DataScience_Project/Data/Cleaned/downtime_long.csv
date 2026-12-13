@@ -1,0 +1,457 @@
+batch,factor,minutes,recorded_blank,factor_name,operator_error
+422111,1,0,True,Emergency stop,False
+422111,2,60,False,Batch change,True
+422111,3,0,True,Labeling error,False
+422111,4,0,True,Inventory shortage,False
+422111,5,0,True,Product spill,True
+422111,6,0,True,Machine adjustment,True
+422111,7,15,False,Machine failure,False
+422111,8,0,True,Batch coding error,True
+422111,9,0,True,Conveyor belt jam,False
+422111,10,0,True,Calibration error,True
+422111,11,0,True,Label switch,True
+422111,12,0,True,Other,False
+422112,1,0,True,Emergency stop,False
+422112,2,20,False,Batch change,True
+422112,3,0,True,Labeling error,False
+422112,4,0,True,Inventory shortage,False
+422112,5,0,True,Product spill,True
+422112,6,0,True,Machine adjustment,True
+422112,7,0,True,Machine failure,False
+422112,8,20,False,Batch coding error,True
+422112,9,0,True,Conveyor belt jam,False
+422112,10,0,True,Calibration error,True
+422112,11,0,True,Label switch,True
+422112,12,0,True,Other,False
+422113,1,0,True,Emergency stop,False
+422113,2,50,False,Batch change,True
+422113,3,0,True,Labeling error,False
+422113,4,0,True,Inventory shortage,False
+422113,5,0,True,Product spill,True
+422113,6,0,True,Machine adjustment,True
+422113,7,0,True,Machine failure,False
+422113,8,0,True,Batch coding error,True
+422113,9,0,True,Conveyor belt jam,False
+422113,10,0,True,Calibration error,True
+422113,11,0,True,Label switch,True
+422113,12,0,True,Other,False
+422114,1,0,True,Emergency stop,False
+422114,2,0,True,Batch change,True
+422114,3,0,True,Labeling error,False
+422114,4,25,False,Inventory shortage,False
+422114,5,0,True,Product spill,True
+422114,6,15,False,Machine adjustment,True
+422114,7,0,True,Machine failure,False
+422114,8,0,True,Batch coding error,True
+422114,9,0,True,Conveyor belt jam,False
+422114,10,0,True,Calibration error,True
+422114,11,0,True,Label switch,True
+422114,12,0,True,Other,False
+422115,1,0,True,Emergency stop,False
+422115,2,0,True,Batch change,True
+422115,3,0,True,Labeling error,False
+422115,4,0,True,Inventory shortage,False
+422115,5,0,True,Product spill,True
+422115,6,0,True,Machine adjustment,True
+422115,7,0,True,Machine failure,False
+422115,8,0,True,Batch coding error,True
+422115,9,0,True,Conveyor belt jam,False
+422115,10,24,False,Calibration error,True
+422115,11,0,True,Label switch,True
+422115,12,0,True,Other,False
+422116,1,0,True,Emergency stop,False
+422116,2,0,True,Batch change,True
+422116,3,0,True,Labeling error,False
+422116,4,0,True,Inventory shortage,False
+422116,5,0,True,Product spill,True
+422116,6,0,True,Machine adjustment,True
+422116,7,0,True,Machine failure,False
+422116,8,0,True,Batch coding error,True
+422116,9,0,True,Conveyor belt jam,False
+422116,10,0,True,Calibration error,True
+422116,11,0,True,Label switch,True
+422116,12,0,True,Other,False
+422117,1,0,True,Emergency stop,False
+422117,2,10,False,Batch change,True
+422117,3,0,True,Labeling error,False
+422117,4,0,True,Inventory shortage,False
+422117,5,0,True,Product spill,True
+422117,6,5,False,Machine adjustment,True
+422117,7,0,True,Machine failure,False
+422117,8,0,True,Batch coding error,True
+422117,9,0,True,Conveyor belt jam,False
+422117,10,0,True,Calibration error,True
+422117,11,0,True,Label switch,True
+422117,12,0,True,Other,False
+422118,1,0,True,Emergency stop,False
+422118,2,0,True,Batch change,True
+422118,3,0,True,Labeling error,False
+422118,4,0,True,Inventory shortage,False
+422118,5,0,True,Product spill,True
+422118,6,14,False,Machine adjustment,True
+422118,7,16,False,Machine failure,False
+422118,8,0,True,Batch coding error,True
+422118,9,0,True,Conveyor belt jam,False
+422118,10,0,True,Calibration error,True
+422118,11,10,False,Label switch,True
+422118,12,20,False,Other,False
+422119,1,0,True,Emergency stop,False
+422119,2,0,True,Batch change,True
+422119,3,0,True,Labeling error,False
+422119,4,25,False,Inventory shortage,False
+422119,5,0,True,Product spill,True
+422119,6,0,True,Machine adjustment,True
+422119,7,0,True,Machine failure,False
+422119,8,0,True,Batch coding error,True
+422119,9,0,True,Conveyor belt jam,False
+422119,10,0,True,Calibration error,True
+422119,11,0,True,Label switch,True
+422119,12,0,True,Other,False
+422120,1,0,True,Emergency stop,False
+422120,2,0,True,Batch change,True
+422120,3,0,True,Labeling error,False
+422120,4,20,False,Inventory shortage,False
+422120,5,15,False,Product spill,True
+422120,6,0,True,Machine adjustment,True
+422120,7,0,True,Machine failure,False
+422120,8,0,True,Batch coding error,True
+422120,9,17,False,Conveyor belt jam,False
+422120,10,0,True,Calibration error,True
+422120,11,0,True,Label switch,True
+422120,12,0,True,Other,False
+422121,1,0,True,Emergency stop,False
+422121,2,0,True,Batch change,True
+422121,3,0,True,Labeling error,False
+422121,4,0,True,Inventory shortage,False
+422121,5,0,True,Product spill,True
+422121,6,0,True,Machine adjustment,True
+422121,7,15,False,Machine failure,False
+422121,8,0,True,Batch coding error,True
+422121,9,0,True,Conveyor belt jam,False
+422121,10,0,True,Calibration error,True
+422121,11,0,True,Label switch,True
+422121,12,0,True,Other,False
+422122,1,0,True,Emergency stop,False
+422122,2,0,True,Batch change,True
+422122,3,0,True,Labeling error,False
+422122,4,0,True,Inventory shortage,False
+422122,5,0,True,Product spill,True
+422122,6,0,True,Machine adjustment,True
+422122,7,25,False,Machine failure,False
+422122,8,0,True,Batch coding error,True
+422122,9,0,True,Conveyor belt jam,False
+422122,10,0,True,Calibration error,True
+422122,11,0,True,Label switch,True
+422122,12,0,True,Other,False
+422123,1,0,True,Emergency stop,False
+422123,2,0,True,Batch change,True
+422123,3,0,True,Labeling error,False
+422123,4,43,False,Inventory shortage,False
+422123,5,0,True,Product spill,True
+422123,6,0,True,Machine adjustment,True
+422123,7,30,False,Machine failure,False
+422123,8,0,True,Batch coding error,True
+422123,9,0,True,Conveyor belt jam,False
+422123,10,0,True,Calibration error,True
+422123,11,0,True,Label switch,True
+422123,12,0,True,Other,False
+422124,1,0,True,Emergency stop,False
+422124,2,0,True,Batch change,True
+422124,3,0,True,Labeling error,False
+422124,4,0,True,Inventory shortage,False
+422124,5,20,False,Product spill,True
+422124,6,20,False,Machine adjustment,True
+422124,7,0,True,Machine failure,False
+422124,8,0,True,Batch coding error,True
+422124,9,0,True,Conveyor belt jam,False
+422124,10,0,True,Calibration error,True
+422124,11,0,True,Label switch,True
+422124,12,0,True,Other,False
+422125,1,0,True,Emergency stop,False
+422125,2,0,True,Batch change,True
+422125,3,0,True,Labeling error,False
+422125,4,0,True,Inventory shortage,False
+422125,5,0,True,Product spill,True
+422125,6,0,True,Machine adjustment,True
+422125,7,0,True,Machine failure,False
+422125,8,0,True,Batch coding error,True
+422125,9,0,True,Conveyor belt jam,False
+422125,10,0,True,Calibration error,True
+422125,11,10,False,Label switch,True
+422125,12,10,False,Other,False
+422126,1,0,True,Emergency stop,False
+422126,2,0,True,Batch change,True
+422126,3,0,True,Labeling error,False
+422126,4,0,True,Inventory shortage,False
+422126,5,0,True,Product spill,True
+422126,6,0,True,Machine adjustment,True
+422126,7,0,True,Machine failure,False
+422126,8,44,False,Batch coding error,True
+422126,9,0,True,Conveyor belt jam,False
+422126,10,0,True,Calibration error,True
+422126,11,0,True,Label switch,True
+422126,12,0,True,Other,False
+422127,1,0,True,Emergency stop,False
+422127,2,0,True,Batch change,True
+422127,3,0,True,Labeling error,False
+422127,4,0,True,Inventory shortage,False
+422127,5,0,True,Product spill,True
+422127,6,23,False,Machine adjustment,True
+422127,7,0,True,Machine failure,False
+422127,8,0,True,Batch coding error,True
+422127,9,0,True,Conveyor belt jam,False
+422127,10,0,True,Calibration error,True
+422127,11,0,True,Label switch,True
+422127,12,0,True,Other,False
+422128,1,0,True,Emergency stop,False
+422128,2,0,True,Batch change,True
+422128,3,0,True,Labeling error,False
+422128,4,0,True,Inventory shortage,False
+422128,5,22,False,Product spill,True
+422128,6,0,True,Machine adjustment,True
+422128,7,30,False,Machine failure,False
+422128,8,0,True,Batch coding error,True
+422128,9,0,True,Conveyor belt jam,False
+422128,10,0,True,Calibration error,True
+422128,11,0,True,Label switch,True
+422128,12,0,True,Other,False
+422129,1,0,True,Emergency stop,False
+422129,2,0,True,Batch change,True
+422129,3,0,True,Labeling error,False
+422129,4,0,True,Inventory shortage,False
+422129,5,0,True,Product spill,True
+422129,6,0,True,Machine adjustment,True
+422129,7,0,True,Machine failure,False
+422129,8,0,True,Batch coding error,True
+422129,9,0,True,Conveyor belt jam,False
+422129,10,0,True,Calibration error,True
+422129,11,0,True,Label switch,True
+422129,12,15,False,Other,False
+422130,1,0,True,Emergency stop,False
+422130,2,20,False,Batch change,True
+422130,3,0,True,Labeling error,False
+422130,4,0,True,Inventory shortage,False
+422130,5,0,True,Product spill,True
+422130,6,0,True,Machine adjustment,True
+422130,7,0,True,Machine failure,False
+422130,8,0,True,Batch coding error,True
+422130,9,0,True,Conveyor belt jam,False
+422130,10,0,True,Calibration error,True
+422130,11,0,True,Label switch,True
+422130,12,0,True,Other,False
+422131,1,0,True,Emergency stop,False
+422131,2,0,True,Batch change,True
+422131,3,0,True,Labeling error,False
+422131,4,20,False,Inventory shortage,False
+422131,5,0,True,Product spill,True
+422131,6,0,True,Machine adjustment,True
+422131,7,0,True,Machine failure,False
+422131,8,0,True,Batch coding error,True
+422131,9,0,True,Conveyor belt jam,False
+422131,10,10,False,Calibration error,True
+422131,11,0,True,Label switch,True
+422131,12,0,True,Other,False
+422132,1,0,True,Emergency stop,False
+422132,2,0,True,Batch change,True
+422132,3,0,True,Labeling error,False
+422132,4,0,True,Inventory shortage,False
+422132,5,0,True,Product spill,True
+422132,6,0,True,Machine adjustment,True
+422132,7,0,True,Machine failure,False
+422132,8,0,True,Batch coding error,True
+422132,9,0,True,Conveyor belt jam,False
+422132,10,0,True,Calibration error,True
+422132,11,0,True,Label switch,True
+422132,12,0,True,Other,False
+422133,1,0,True,Emergency stop,False
+422133,2,0,True,Batch change,True
+422133,3,0,True,Labeling error,False
+422133,4,0,True,Inventory shortage,False
+422133,5,0,True,Product spill,True
+422133,6,0,True,Machine adjustment,True
+422133,7,20,False,Machine failure,False
+422133,8,0,True,Batch coding error,True
+422133,9,0,True,Conveyor belt jam,False
+422133,10,0,True,Calibration error,True
+422133,11,0,True,Label switch,True
+422133,12,0,True,Other,False
+422134,1,0,True,Emergency stop,False
+422134,2,0,True,Batch change,True
+422134,3,0,True,Labeling error,False
+422134,4,0,True,Inventory shortage,False
+422134,5,0,True,Product spill,True
+422134,6,0,True,Machine adjustment,True
+422134,7,30,False,Machine failure,False
+422134,8,20,False,Batch coding error,True
+422134,9,0,True,Conveyor belt jam,False
+422134,10,0,True,Calibration error,True
+422134,11,0,True,Label switch,True
+422134,12,0,True,Other,False
+422135,1,0,True,Emergency stop,False
+422135,2,0,True,Batch change,True
+422135,3,0,True,Labeling error,False
+422135,4,30,False,Inventory shortage,False
+422135,5,0,True,Product spill,True
+422135,6,0,True,Machine adjustment,True
+422135,7,0,True,Machine failure,False
+422135,8,0,True,Batch coding error,True
+422135,9,0,True,Conveyor belt jam,False
+422135,10,0,True,Calibration error,True
+422135,11,0,True,Label switch,True
+422135,12,15,False,Other,False
+422136,1,0,True,Emergency stop,False
+422136,2,0,True,Batch change,True
+422136,3,0,True,Labeling error,False
+422136,4,0,True,Inventory shortage,False
+422136,5,0,True,Product spill,True
+422136,6,0,True,Machine adjustment,True
+422136,7,0,True,Machine failure,False
+422136,8,0,True,Batch coding error,True
+422136,9,0,True,Conveyor belt jam,False
+422136,10,0,True,Calibration error,True
+422136,11,0,True,Label switch,True
+422136,12,0,True,Other,False
+422137,1,0,True,Emergency stop,False
+422137,2,0,True,Batch change,True
+422137,3,0,True,Labeling error,False
+422137,4,0,True,Inventory shortage,False
+422137,5,0,True,Product spill,True
+422137,6,0,True,Machine adjustment,True
+422137,7,0,True,Machine failure,False
+422137,8,30,False,Batch coding error,True
+422137,9,0,True,Conveyor belt jam,False
+422137,10,15,False,Calibration error,True
+422137,11,0,True,Label switch,True
+422137,12,0,True,Other,False
+422138,1,0,True,Emergency stop,False
+422138,2,0,True,Batch change,True
+422138,3,20,False,Labeling error,False
+422138,4,0,True,Inventory shortage,False
+422138,5,0,True,Product spill,True
+422138,6,0,True,Machine adjustment,True
+422138,7,0,True,Machine failure,False
+422138,8,0,True,Batch coding error,True
+422138,9,0,True,Conveyor belt jam,False
+422138,10,0,True,Calibration error,True
+422138,11,0,True,Label switch,True
+422138,12,0,True,Other,False
+422139,1,0,True,Emergency stop,False
+422139,2,0,True,Batch change,True
+422139,3,0,True,Labeling error,False
+422139,4,20,False,Inventory shortage,False
+422139,5,0,True,Product spill,True
+422139,6,15,False,Machine adjustment,True
+422139,7,0,True,Machine failure,False
+422139,8,0,True,Batch coding error,True
+422139,9,0,True,Conveyor belt jam,False
+422139,10,0,True,Calibration error,True
+422139,11,0,True,Label switch,True
+422139,12,0,True,Other,False
+422140,1,0,True,Emergency stop,False
+422140,2,0,True,Batch change,True
+422140,3,0,True,Labeling error,False
+422140,4,0,True,Inventory shortage,False
+422140,5,0,True,Product spill,True
+422140,6,50,False,Machine adjustment,True
+422140,7,0,True,Machine failure,False
+422140,8,0,True,Batch coding error,True
+422140,9,0,True,Conveyor belt jam,False
+422140,10,0,True,Calibration error,True
+422140,11,13,False,Label switch,True
+422140,12,0,True,Other,False
+422141,1,0,True,Emergency stop,False
+422141,2,0,True,Batch change,True
+422141,3,0,True,Labeling error,False
+422141,4,0,True,Inventory shortage,False
+422141,5,0,True,Product spill,True
+422141,6,0,True,Machine adjustment,True
+422141,7,0,True,Machine failure,False
+422141,8,0,True,Batch coding error,True
+422141,9,0,True,Conveyor belt jam,False
+422141,10,0,True,Calibration error,True
+422141,11,0,True,Label switch,True
+422141,12,7,False,Other,False
+422142,1,0,True,Emergency stop,False
+422142,2,0,True,Batch change,True
+422142,3,0,True,Labeling error,False
+422142,4,0,True,Inventory shortage,False
+422142,5,0,True,Product spill,True
+422142,6,30,False,Machine adjustment,True
+422142,7,0,True,Machine failure,False
+422142,8,0,True,Batch coding error,True
+422142,9,0,True,Conveyor belt jam,False
+422142,10,0,True,Calibration error,True
+422142,11,0,True,Label switch,True
+422142,12,0,True,Other,False
+422143,1,0,True,Emergency stop,False
+422143,2,0,True,Batch change,True
+422143,3,0,True,Labeling error,False
+422143,4,0,True,Inventory shortage,False
+422143,5,0,True,Product spill,True
+422143,6,40,False,Machine adjustment,True
+422143,7,18,False,Machine failure,False
+422143,8,0,True,Batch coding error,True
+422143,9,0,True,Conveyor belt jam,False
+422143,10,0,True,Calibration error,True
+422143,11,0,True,Label switch,True
+422143,12,0,True,Other,False
+422144,1,0,True,Emergency stop,False
+422144,2,0,True,Batch change,True
+422144,3,0,True,Labeling error,False
+422144,4,0,True,Inventory shortage,False
+422144,5,0,True,Product spill,True
+422144,6,30,False,Machine adjustment,True
+422144,7,0,True,Machine failure,False
+422144,8,24,False,Batch coding error,True
+422144,9,0,True,Conveyor belt jam,False
+422144,10,0,True,Calibration error,True
+422144,11,0,True,Label switch,True
+422144,12,0,True,Other,False
+422145,1,0,True,Emergency stop,False
+422145,2,0,True,Batch change,True
+422145,3,22,False,Labeling error,False
+422145,4,0,True,Inventory shortage,False
+422145,5,0,True,Product spill,True
+422145,6,0,True,Machine adjustment,True
+422145,7,0,True,Machine failure,False
+422145,8,0,True,Batch coding error,True
+422145,9,0,True,Conveyor belt jam,False
+422145,10,0,True,Calibration error,True
+422145,11,0,True,Label switch,True
+422145,12,0,True,Other,False
+422146,1,0,True,Emergency stop,False
+422146,2,0,True,Batch change,True
+422146,3,0,True,Labeling error,False
+422146,4,0,True,Inventory shortage,False
+422146,5,0,True,Product spill,True
+422146,6,30,False,Machine adjustment,True
+422146,7,25,False,Machine failure,False
+422146,8,0,True,Batch coding error,True
+422146,9,0,True,Conveyor belt jam,False
+422146,10,0,True,Calibration error,True
+422146,11,0,True,Label switch,True
+422146,12,7,False,Other,False
+422147,1,0,True,Emergency stop,False
+422147,2,0,True,Batch change,True
+422147,3,0,True,Labeling error,False
+422147,4,17,False,Inventory shortage,False
+422147,5,0,True,Product spill,True
+422147,6,60,False,Machine adjustment,True
+422147,7,30,False,Machine failure,False
+422147,8,0,True,Batch coding error,True
+422147,9,0,True,Conveyor belt jam,False
+422147,10,0,True,Calibration error,True
+422147,11,0,True,Label switch,True
+422147,12,0,True,Other,False
+422148,1,0,True,Emergency stop,False
+422148,2,0,True,Batch change,True
+422148,3,0,True,Labeling error,False
+422148,4,25,False,Inventory shortage,False
+422148,5,0,True,Product spill,True
+422148,6,0,True,Machine adjustment,True
+422148,7,0,True,Machine failure,False
+422148,8,7,False,Batch coding error,True
+422148,9,0,True,Conveyor belt jam,False
+422148,10,0,True,Calibration error,True
+422148,11,0,True,Label switch,True
+422148,12,0,True,Other,False

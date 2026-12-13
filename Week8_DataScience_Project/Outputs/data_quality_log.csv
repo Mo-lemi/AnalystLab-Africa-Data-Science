@@ -1,0 +1,11 @@
+issue,evidence,decision,impact
+Line downtime has a two-row header and factor IDs stored as decimals,"Row 1 'Downtime factor', row 2 IDs 1, 2.0 ... 12.0",Read row 2 as header; IDs converted to int,None
+Line downtime is wide (one column per factor),38 rows x 12 factor columns,Reshaped to one row per batch x factor (456 rows),Required for joins and factor analysis
+Blank downtime cells,395 of 456 cells blank; no recorded zeros,Blank = 0 minutes (flag kept),Confirmed by exact reconciliation with excess time
+End Time of batch 422148 stored as 1900-01-01 01:05,Excel time past 24:00,Clock part used; +24 h when end < start,Duration 130 min (naive subtraction gives -1310)
+Batch 422148 dated 3 Sep but starts when 422147 ended on 2 Sep,Start 22:55 = previous end 22:55,Recorded date kept; inconsistency documented,Daily summary only
+No batches on 1 Sep 2024,Calendar gap between 31 Aug and 2 Sep,Not imputed,Cannot tell idle from missing
+Emergency stop (factor 1) never recorded,Column 1 blank for all batches,Kept with 0 minutes,Shown in factor tables
+OR-600 has a single batch,1 of 38 batches,"Shown descriptively, left out of product tests",No test possible for it
+Operators ran different product mixes,See operator x product table (6.2),Product-mix adjustment and within-product permutation,Raw operator rankings would be misleading
+Recorded downtime equals excess time for every batch,Difference 0 min in 38/38 batches,Treated as consistent; flagged as likely after-the-fact attribution,Factor split depends on recording judgement

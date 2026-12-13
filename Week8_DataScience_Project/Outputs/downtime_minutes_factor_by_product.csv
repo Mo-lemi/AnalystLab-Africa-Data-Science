@@ -1,0 +1,12 @@
+factor_name,CO-600,CO-2L,DC-600,LE-600,OR-600,RB-600
+Machine adjustment,57,120,0,20,0,135
+Machine failure,116,55,50,0,15,18
+Inventory shortage,108,42,30,25,0,20
+Batch change,20,0,0,80,60,0
+Batch coding error,44,31,20,20,0,30
+Other,45,7,15,0,0,7
+Product spill,57,0,0,0,0,0
+Calibration error,10,0,0,24,0,15
+Labeling error,0,22,0,0,0,20
+Label switch,20,0,0,0,0,13
+Conveyor belt jam,17,0,0,0,0,0

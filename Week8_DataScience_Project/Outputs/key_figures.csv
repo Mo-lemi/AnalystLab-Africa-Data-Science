@@ -1,0 +1,99 @@
+figure,value
+H1_p_holm,1.0
+H2_p_holm,1.0
+H3_p_holm,1.0
+H4_p_holm,1.0
+H5_p_holm,1.0
+H6_p_holm,1.0
+actual_max,205.0
+actual_mean,101.52631578947368
+actual_median,100.0
+actual_min,60.0
+actual_std,29.975428533875437
+batches_crossing_midnight,1.0
+batches_reconciled_exactly,38.0
+downtime_max,107.0
+downtime_mean,36.526315789473685
+downtime_median,33.5
+downtime_min,0.0
+downtime_per_event_mean,22.75409836065574
+downtime_std,23.13501714916538
+efficiency_overall_pct,64.02280974598237
+excess_max,107.0
+excess_mean,36.526315789473685
+excess_median,33.5
+excess_min,0.0
+excess_std,23.13501714916538
+factor_minutes::Batch change,160.0
+factor_minutes::Batch coding error,145.0
+factor_minutes::Calibration error,49.0
+factor_minutes::Conveyor belt jam,17.0
+factor_minutes::Emergency stop,0.0
+factor_minutes::Inventory shortage,225.0
+factor_minutes::Label switch,33.0
+factor_minutes::Labeling error,42.0
+factor_minutes::Machine adjustment,332.0
+factor_minutes::Machine failure,254.0
+factor_minutes::Other,74.0
+factor_minutes::Product spill,57.0
+factor_occurrences::Batch change,5.0
+factor_occurrences::Batch coding error,6.0
+factor_occurrences::Calibration error,3.0
+factor_occurrences::Conveyor belt jam,1.0
+factor_occurrences::Emergency stop,0.0
+factor_occurrences::Inventory shortage,9.0
+factor_occurrences::Label switch,3.0
+factor_occurrences::Labeling error,2.0
+factor_occurrences::Machine adjustment,12.0
+factor_occurrences::Machine failure,11.0
+factor_occurrences::Other,6.0
+factor_occurrences::Product spill,3.0
+h1_H,1.3435672988666343
+h3_H,0.45594060176917717
+h4_chi2,16.017777777777777
+h5_H,0.6847306457367118
+h6_chi2,37.55861531986533
+n_batches,38.0
+n_events,61.0
+operator_batches::Charlie,11.0
+operator_batches::Dee,11.0
+operator_batches::Dennis,8.0
+operator_batches::Mac,8.0
+operator_efficiency_pct::Charlie,66.83937823834196
+operator_efficiency_pct::Dee,64.07766990291262
+operator_efficiency_pct::Dennis,63.170731707317074
+operator_efficiency_pct::Mac,60.94117647058823
+operator_error_min::Charlie,228.0
+operator_error_min::Dee,192.0
+operator_error_min::Dennis,164.0
+operator_error_min::Mac,192.0
+operator_error_min_total,776.0
+operator_error_share_pct,55.90778097982709
+operator_excess_mean::Charlie,34.90909090909091
+operator_excess_mean::Dee,33.63636363636363
+operator_excess_mean::Dennis,37.75
+operator_excess_mean::Mac,41.5
+operator_mix_adjusted_diff_per_batch::Charlie,-2.851515151515152
+operator_mix_adjusted_diff_per_batch::Dee,-0.3435064935064919
+operator_mix_adjusted_diff_per_batch::Dennis,0.5369047619047649
+operator_mix_adjusted_diff_per_batch::Mac,3.856250000000003
+operator_product_cramers_v,0.5285243826807077
+power_80_shift_min,35.0
+product_downtime_min::CO-2L,277.0
+product_downtime_min::CO-600,494.0
+product_downtime_min::DC-600,115.0
+product_downtime_min::LE-600,169.0
+product_downtime_min::OR-600,75.0
+product_downtime_min::RB-600,258.0
+product_efficiency_pct::CO-2L,63.88526727509778
+product_efficiency_pct::CO-600,64.56241032998565
+product_efficiency_pct::DC-600,67.6056338028169
+product_efficiency_pct::LE-600,68.05293005671078
+product_efficiency_pct::OR-600,44.44444444444444
+product_efficiency_pct::RB-600,61.94690265486726
+reconciliation_abs_difference_total,0.0
+size_mwu_U_excess,119.0
+total_actual_min,3858.0
+total_downtime_min,1388.0
+total_excess_min,1388.0
+total_standard_min,2470.0

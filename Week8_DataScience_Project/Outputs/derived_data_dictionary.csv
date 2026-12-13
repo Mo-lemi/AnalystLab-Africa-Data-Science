@@ -1,0 +1,34 @@
+file,column,definition
+batches_clean.csv,date,Recorded production date
+batches_clean.csv,seq,Running order 1..38 (batch ID order)
+batches_clean.csv,batch,Batch ID
+batches_clean.csv,product,Product ID
+batches_clean.csv,flavour,Soda flavour
+batches_clean.csv,size,Size as given
+batches_clean.csv,size_ml,Size in ml
+batches_clean.csv,operator,Operator in charge
+batches_clean.csv,start_time / end_time,Clock times HH:MM
+batches_clean.csv,start_min / end_min,Minutes after midnight
+batches_clean.csv,crosses_midnight,End clock time earlier than start
+batches_clean.csv,end_cell_has_day,End Time cell stored with a day part in Excel
+batches_clean.csv,actual_min,Actual batch duration in minutes
+batches_clean.csv,min_batch_min,Product minimum batch time
+batches_clean.csv,excess_min,actual_min - min_batch_min
+batches_clean.csv,relative_excess_pct,excess_min / min_batch_min x 100
+batches_clean.csv,batch_efficiency_pct,min_batch_min / actual_min x 100
+batches_clean.csv,downtime_min,"Recorded downtime, all factors"
+batches_clean.csv,operator_error_min,"Recorded downtime, operator-error factors"
+batches_clean.csv,non_operator_min,"Recorded downtime, other factors"
+batches_clean.csv,n_events,Number of factors with downtime
+batches_clean.csv,unexplained_min,excess_min - downtime_min
+batches_clean.csv,any_downtime,downtime_min > 0
+batches_clean.csv,product_changeover,Product differs from the previous batch
+batches_clean.csv,operator_handover,Operator differs from the previous batch
+batches_clean.csv,continues_previous,Starts the minute the previous batch ended
+batches_clean.csv,start_hour,Hour the batch started
+downtime_long.csv,batch,Batch ID
+downtime_long.csv,factor,Downtime factor ID
+downtime_long.csv,minutes,Downtime minutes (blank -> 0)
+downtime_long.csv,recorded_blank,Cell was blank in the workbook
+downtime_long.csv,factor_name,Factor description
+downtime_long.csv,operator_error,Factor classified as operator error

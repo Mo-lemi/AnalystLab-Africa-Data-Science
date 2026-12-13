@@ -1,0 +1,12 @@
+check,passed,detail
+Batch is unique in Line productivity,True,38 unique of 38
+Batch is unique in Line downtime,True,38 unique of 38
+Same batches in both fact tables,True,only in productivity: []; only in downtime: []
+Product is unique in Products,True,6 products
+Every batch's product exists in Products,True,unknown: []
+Every product was produced at least once,True,never produced: []
+Factor is unique in Downtime factors,True,12 factors
+Downtime columns are exactly the factor IDs,True,"columns [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]"
+Batch IDs are consecutive,True,422111 to 422148
+Operator names have no stray spaces,True,"Charlie, Dee, Dennis, Mac"
+Operator Error is only Yes/No,True,"['No', 'Yes']"

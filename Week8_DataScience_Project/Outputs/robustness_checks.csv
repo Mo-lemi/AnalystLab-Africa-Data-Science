@@ -1,0 +1,15 @@
+hypothesis,variant,p_value,significant_at_0.05
+H1,"Main: excess minutes, permutation",0.7336,False
+H1,Relative excess (% of minimum) instead of minutes,0.6182,False
+H1,600 ml batches only (drop the 5 CO-2L batches),0.3452,False
+H1,Drop batch 422148 (date inconsistency),0.7392,False
+H1,Per-batch efficiency instead of excess,0.6182,False
+H1,Welch's ANOVA (parametric),0.8737155493592245,False
+H2,Main: within-product permutation,0.6503,False
+H2,Two-way ANOVA F-test for operator (Type II),0.88796287088916,False
+H3,"Main: operator-error minutes, permutation",0.9329,False
+H3,"Operator-error minutes, permuted within product",0.893,False
+H4,Main: batch-level permutation,0.3176,False
+H4,Permuted within product,0.5058,False
+H4,Excluding the first production day (29 Aug),0.4154,False
+H4,Excluding Batch change and Batch coding error,0.9312,False

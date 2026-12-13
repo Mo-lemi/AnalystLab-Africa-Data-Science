@@ -1,0 +1,7 @@
+id,hypothesis,test,statistic,p_value,p_permutation,effect_size,effect_measure,n,p_holm,reject_H0_at_0.05_holm
+H1,Excess time differs by operator (unadjusted),Kruskal-Wallis,1.3435672988666343,0.7188144972594834,0.7336,0.0,epsilon²,38,1.0,False
+H2,"Excess time differs by operator, product held constant","Kruskal-Wallis on within-product residuals, permuted within product",1.4536845353026662,0.6503,0.6503,0.0,epsilon²,38,1.0,False
+H3,Operator-error downtime per batch differs by operator,Kruskal-Wallis,0.45594060176917717,0.9284587849121071,0.9329,0.0,epsilon²,38,1.0,False
+H4,Operator-error categories are associated with operator,"χ² statistic, batch-level permutation",16.017777777777777,0.3176,0.3176,0.40847503210337327,Cramér's V,32,1.0,False
+H5,Relative excess time differs by product (excl. OR-600),Kruskal-Wallis,0.6847306457367118,0.9531985083351509,0.9575,0.0,epsilon²,37,1.0,False
+H6,Downtime factor occurrence is associated with product (excl. OR-600),"χ² statistic, batch-level permutation",37.55861531986533,0.4492,0.4492,0.39893191785588566,Cramér's V,59,1.0,False

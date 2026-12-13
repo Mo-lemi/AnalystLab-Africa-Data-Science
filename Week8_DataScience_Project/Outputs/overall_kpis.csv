@@ -1,0 +1,12 @@
+,value
+Batches,38.0
+Total actual production time (min),3858.0
+Total standard (minimum) time (min),2470.0
+Total excess time (min),1388.0
+Overall production efficiency (%),64.02280974598237
+Mean of per-batch efficiencies (%) [not the brief's measure],67.07669657560957
+Total recorded downtime (min),1388.0
+Operator-error downtime (min),776.0
+Operator-error share of downtime (%),55.90778097982709
+Batches with downtime,35.0
+Downtime events,61.0

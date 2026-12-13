@@ -1,0 +1,62 @@
+batch,factor,minutes,recorded_blank,factor_name,operator_error,date,product,operator
+422111,2,60,False,Batch change,True,2024-08-29,OR-600,Mac
+422111,7,15,False,Machine failure,False,2024-08-29,OR-600,Mac
+422112,2,20,False,Batch change,True,2024-08-29,LE-600,Mac
+422112,8,20,False,Batch coding error,True,2024-08-29,LE-600,Mac
+422113,2,50,False,Batch change,True,2024-08-29,LE-600,Mac
+422114,4,25,False,Inventory shortage,False,2024-08-29,LE-600,Mac
+422114,6,15,False,Machine adjustment,True,2024-08-29,LE-600,Mac
+422115,10,24,False,Calibration error,True,2024-08-29,LE-600,Charlie
+422117,2,10,False,Batch change,True,2024-08-29,LE-600,Charlie
+422117,6,5,False,Machine adjustment,True,2024-08-29,LE-600,Charlie
+422118,6,14,False,Machine adjustment,True,2024-08-30,CO-600,Dee
+422118,7,16,False,Machine failure,False,2024-08-30,CO-600,Dee
+422118,11,10,False,Label switch,True,2024-08-30,CO-600,Dee
+422118,12,20,False,Other,False,2024-08-30,CO-600,Dee
+422119,4,25,False,Inventory shortage,False,2024-08-30,CO-600,Dee
+422120,4,20,False,Inventory shortage,False,2024-08-30,CO-600,Dee
+422120,5,15,False,Product spill,True,2024-08-30,CO-600,Dee
+422120,9,17,False,Conveyor belt jam,False,2024-08-30,CO-600,Dee
+422121,7,15,False,Machine failure,False,2024-08-30,CO-600,Dennis
+422122,7,25,False,Machine failure,False,2024-08-30,CO-600,Dennis
+422123,4,43,False,Inventory shortage,False,2024-08-30,CO-600,Dennis
+422123,7,30,False,Machine failure,False,2024-08-30,CO-600,Dennis
+422124,5,20,False,Product spill,True,2024-08-30,CO-600,Dennis
+422124,6,20,False,Machine adjustment,True,2024-08-30,CO-600,Dennis
+422125,11,10,False,Label switch,True,2024-08-30,CO-600,Charlie
+422125,12,10,False,Other,False,2024-08-30,CO-600,Charlie
+422126,8,44,False,Batch coding error,True,2024-08-30,CO-600,Charlie
+422127,6,23,False,Machine adjustment,True,2024-08-30,CO-600,Charlie
+422128,5,22,False,Product spill,True,2024-08-30,CO-600,Charlie
+422128,7,30,False,Machine failure,False,2024-08-30,CO-600,Charlie
+422129,12,15,False,Other,False,2024-08-30,CO-600,Charlie
+422130,2,20,False,Batch change,True,2024-08-31,CO-600,Dee
+422131,4,20,False,Inventory shortage,False,2024-08-31,CO-600,Dee
+422131,10,10,False,Calibration error,True,2024-08-31,CO-600,Dee
+422133,7,20,False,Machine failure,False,2024-08-31,DC-600,Dee
+422134,7,30,False,Machine failure,False,2024-08-31,DC-600,Mac
+422134,8,20,False,Batch coding error,True,2024-08-31,DC-600,Mac
+422135,4,30,False,Inventory shortage,False,2024-08-31,DC-600,Mac
+422135,12,15,False,Other,False,2024-08-31,DC-600,Mac
+422137,8,30,False,Batch coding error,True,2024-09-02,RB-600,Dee
+422137,10,15,False,Calibration error,True,2024-09-02,RB-600,Dee
+422138,3,20,False,Labeling error,False,2024-09-02,RB-600,Dee
+422139,4,20,False,Inventory shortage,False,2024-09-02,RB-600,Dee
+422139,6,15,False,Machine adjustment,True,2024-09-02,RB-600,Dee
+422140,6,50,False,Machine adjustment,True,2024-09-02,RB-600,Dee
+422140,11,13,False,Label switch,True,2024-09-02,RB-600,Dee
+422141,12,7,False,Other,False,2024-09-02,RB-600,Dennis
+422142,6,30,False,Machine adjustment,True,2024-09-02,RB-600,Dennis
+422143,6,40,False,Machine adjustment,True,2024-09-02,RB-600,Dennis
+422143,7,18,False,Machine failure,False,2024-09-02,RB-600,Dennis
+422144,6,30,False,Machine adjustment,True,2024-09-02,CO-2L,Dennis
+422144,8,24,False,Batch coding error,True,2024-09-02,CO-2L,Dennis
+422145,3,22,False,Labeling error,False,2024-09-02,CO-2L,Charlie
+422146,6,30,False,Machine adjustment,True,2024-09-02,CO-2L,Charlie
+422146,7,25,False,Machine failure,False,2024-09-02,CO-2L,Charlie
+422146,12,7,False,Other,False,2024-09-02,CO-2L,Charlie
+422147,4,17,False,Inventory shortage,False,2024-09-02,CO-2L,Charlie
+422147,6,60,False,Machine adjustment,True,2024-09-02,CO-2L,Charlie
+422147,7,30,False,Machine failure,False,2024-09-02,CO-2L,Charlie
+422148,4,25,False,Inventory shortage,False,2024-09-03,CO-2L,Mac
+422148,8,7,False,Batch coding error,True,2024-09-03,CO-2L,Mac

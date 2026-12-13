@@ -1,0 +1,6 @@
+batch,date,product,operator,actual_min,min_batch_min,excess_min,relative_excess_pct,outlier,causes
+422111,2024-08-29,OR-600,Mac,135,60,75,125.0,False,"Batch change 60, Machine failure 15"
+422123,2024-08-30,CO-600,Dennis,133,60,73,121.66666666666667,False,"Inventory shortage 43, Machine failure 30"
+422147,2024-09-02,CO-2L,Charlie,205,98,107,109.18367346938776,True,"Machine adjustment 60, Machine failure 30, Inventory shortage 17"
+422140,2024-09-02,RB-600,Dee,123,60,63,105.0,False,"Machine adjustment 50, Label switch 13"
+422118,2024-08-30,CO-600,Dee,120,60,60,100.0,False,"Other 20, Machine failure 16, Machine adjustment 14, Label switch 10"

@@ -1,0 +1,6 @@
+date,batches,operators,products,actual_min,standard_min,downtime_min,efficiency_pct
+2024-08-29,7,"Charlie, Mac","OR-600, LE-600",664,420,244,63.25301204819277
+2024-08-30,12,"Charlie, Dee, Dennis",CO-600,1164,720,444,61.855670103092784
+2024-08-31,7,"Dee, Mac","CO-600, DC-600",585,420,165,71.7948717948718
+2024-09-02,11,"Charlie, Dee, Dennis","RB-600, CO-2L",1315,812,503,61.749049429657795
+2024-09-03,1,Mac,CO-2L,130,98,32,75.38461538461539

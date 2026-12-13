@@ -48,6 +48,9 @@ Week8_DataScience_Project/
 │   └── interactive/             # the Plotly charts as interactive HTML (hover for values)
 ├── Reports/
 │   └── Week8_Manufacturing_Data_Science_Report.pdf   # 15-page Data Science report
+├── Presentation/
+│   ├── Week8_Manufacturing_Presentation.pdf              # 16-slide stakeholder deck
+│   └── Week8_Manufacturing_Presentation_Speaker_Notes.md # what to say on each slide
 ├── validation/
 │   └── independent_check.py     # standard-library-only recalculation of the key figures
 ├── scripts/

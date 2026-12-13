@@ -2,7 +2,7 @@
 
 **Molemi Molokoane** · Data Science Track, AnalystLab Africa Experience Lab (2026)
 
-Seven end-to-end data science projects, one per week of the internship. Each one starts from a raw
+Eight end-to-end data science projects, one per week of the internship. Each one starts from a raw
 dataset and a business brief, and ends with a cleaned dataset, a fully executed notebook, charts and a
 written report. Every project documents its assumptions and limitations, and from Week 1 onwards the
 headline figures are re-checked by an independent script.
@@ -18,6 +18,7 @@ headline figures are re-checked by an independent script.
 | 5 | [Electricity Consumption: Statistical and Time-Series Analysis](Week5_DataScience_Project/) | Energy (10-minute load, 3 zones) | MSTL decomposition, seasonality strength, temperature response, HAC inference, event analysis (Ramadan) |
 | 6 | [S&P 500 Stock Performance, 2014–2017](Week6_DataScience_Project/) | Finance (505 stocks, 4 years) | Return and volatility tests, ARCH effects, rolling correlation, STL, out-of-sample forecast comparison (Diebold-Mariano) |
 | 7 | [Remote Work, Productivity and Workplace Preferences](Week7_DataScience_Project/) | HR (two employee surveys, 2020 and 2021) | Survey data quality, Mann-Whitney, proportional-odds regression, best-worst scaling, multiple-testing control |
+| 8 | [Manufacturing Line Productivity and Downtime](Week8_DataScience_Project/) | Manufacturing (soda bottling line, 38 batches) | Wide-to-long reshaping, efficiency and downtime reconciliation, permutation tests, product-mix adjustment, power analysis |
 
 Each project's README opens with its key findings.
 
@@ -37,10 +38,10 @@ Each project's README opens with its key findings.
 WeekN_DataScience_Project/
 ├── WeekN_*.ipynb          # the full analysis, executed, with outputs
 ├── *_prep.py              # cleaning and analysis functions used by the notebook
-├── charts.py              # shared chart style (Weeks 5-7)
-├── Data/                  # raw data as supplied (Data/Cleaned/ is rebuilt by the notebook, not committed)
+├── charts.py              # shared chart style (Weeks 5-8)
+├── Data/                  # raw data as supplied (Data/Cleaned/ is rebuilt by the notebook; committed only for Week 8, where it is tiny)
 ├── Outputs/               # key figures and result tables
-├── Visualizations/        # every chart (PNG; Weeks 5-7 also interactive HTML)
+├── Visualizations/        # every chart (PNG; Weeks 5-8 also interactive HTML)
 ├── Reports/               # the written report (PDF)
 ├── scripts/               # rebuild the report from the outputs
 ├── tests/                 # unit tests for the prep module
@@ -61,9 +62,9 @@ Every week has its own pinned `requirements.txt`. All tests and independent chec
 # from the repository root
 python -m venv .venv
 source .venv/bin/activate                  # Windows: .venv\Scripts\activate
-pip install -r Week7_DataScience_Project/requirements.txt
+pip install -r Week8_DataScience_Project/requirements.txt
 
-cd Week7_DataScience_Project
+cd Week8_DataScience_Project
 python -m pytest                           # unit tests
 python validation/independent_check.py     # independent recalculation (standard library only)
 jupyter notebook                           # open the notebook and Run All

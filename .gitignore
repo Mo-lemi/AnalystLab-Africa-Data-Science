@@ -33,3 +33,6 @@ Week*_DataScience_Project/Reports/*.docx
 
 # Colab download bundles (the notebooks also save them locally)
 week*_outputs.zip
+
+# Week 8 cleaned datasets are tiny (under 60 KB) and are a deliverable, so they are kept
+!Week8_DataScience_Project/Data/Cleaned/
